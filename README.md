@@ -1,0 +1,40 @@
+# AIResearch：AI 前沿问题追踪
+
+跟踪 AI 研究最前沿的关键问题，记录进展，识别并预测下一步的发展方向。
+
+按**问题**组织，而不是按论文组织：每个问题一份持续更新的"现状判断"，配合按月的进展日志和可回顾的预测记录，用来检验自己的判断是否准确。
+
+## 正在追踪的问题
+
+| 问题 | 文件 | 当前判断（一句话） |
+|---|---|---|
+| 世界模型 | [questions/world-models.md](questions/world-models.md) | 交互式世界生成已产品化，但用于机器人规划和训练的可靠性尚未被证明，缺少独立基准 |
+| 递归自我改进（RSI） | [questions/rsi.md](questions/rsi.md) | 有界自我改进已是常态，头部实验室自报越过研发自动化阈值；开放式 RSI 未被证明 |
+| 长程智能体 | [questions/long-horizon-agents.md](questions/long-horizon-agents.md) | 可验证任务的时间跨度达数十小时、约 3.6 个月翻倍；瓶颈转向验证与判断力 |
+
+日志标签：`世界模型` `RSI` `长程智能体`
+
+## 目录结构
+
+```
+questions/     每个关键问题一个文件（模板：templates/question.md）
+log/           按月进展日志 YYYY-MM.md，只追加
+predictions.md 预测记录：概率、截止日期、判定标准、结果
+reviews/       季度回顾 YYYY-QN.md（模板：templates/review.md）
+sources.md     信息来源清单与分级
+templates/     各类文件模板
+```
+
+## 更新节奏
+
+| 频率 | 做什么 |
+|---|---|
+| 每周 | 按 [sources.md](sources.md) 检索新进展，追加到当月 `log/`，以 PR 形式提交审核 |
+| 每月 | 把日志中的重要条目提炼进 `questions/` 下的问题文件，更新"当前判断"和指标表 |
+| 每季度 | 在 `reviews/` 写回顾：给到期预测打分（Brier），记录判断变化，新增预测 |
+
+## 写作约定
+
+- 每条事实附来源链接；只有二手或单一来源的，标注【待核实】。
+- 预测写下后不回改概率；改变判断就新增一条，引用旧编号。
+- 新增问题：复制 `templates/question.md` 到 `questions/`，在上表和日志标签中登记，并在 `predictions.md` 中用新前缀编号。
