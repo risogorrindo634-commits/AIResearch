@@ -2,7 +2,7 @@
 
 > 最后更新：2026-12-01 · 当前判断：交互式世界生成已经产品化（Genie、Marble），但"可用于规划和训练机器人的、物理可信的长时程世界模型"仍未被证明；行业缺少独立基准和公开的 sim-to-real 数据。
 
-> ⚠️ 种子内容说明：本文件由首轮调研整理，部分数字来自二手或低质量来源，已标注【待核实】。下一轮汇总应优先回溯一手来源。
+> 2026-12-01 已核实一轮：AMD 收购 World Labs、AMI Labs 融资、Sora 关停均已对照原始报道更正。Genie 4 的技术参数仍缺少官方数字。
 
 ## 1. 问题定义
 世界模型：能根据当前状态和动作预测环境未来状态的模型，用于（a）生成可交互的模拟世界、（b）让智能体在"想象"中规划、（c）为机器人/自动驾驶生成训练数据。
@@ -21,12 +21,12 @@
 | 日期 | 进展 | 来源 | 说明了什么 |
 |---|---|---|---|
 | 2026-10-27 | Google DeepMind 发布 Genie 4（受信测试者研究预览），一致性约 2 分钟（Genie 3 的两倍）；未公布分辨率、帧率和基准；演示了与 Gemini Robotics 结合为 Apptronik Apollo 人形机器人规划 | [Wikipedia](https://en.wikipedia.org/wiki/Genie_(AI_model))、[ctaio](https://ctaio.dev/en/physical-ai/world-models/google-genie/) | 一致性时长每代约翻倍；开始从"可玩世界"走向"机器人规划" |
-| 2026-09 | 【待核实】AMD 同意以约 82 亿美元股票收购 World Labs；World Labs 发布 Atlas 全模态模型 | [ctaio](https://ctaio.dev/en/physical-ai/world-models/google-genie/)（单一来源） | 如属实，说明硬件厂商在争夺世界模型入口 |
+| 2026-09-28 | AMD 宣布以 82 亿美元收购 World Labs，李飞飞出任 AMD 执行副总裁兼首席科学家；预计年底前完成（需监管批准）。【待核实】有报道称 2026-11-16 已完成交割；World Labs 9 月发布 Atlas 全模态模型 | [TechCrunch](https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/)、[HPCwire](https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/)、ctaio | 芯片厂商直接收购世界模型团队，争夺物理 AI 入口 |
 | 2026-09 | Runway GWM Worlds 2 研究预览，720p/24fps 带音频 | ctaio | 视频生成公司转向交互式世界 |
 | 2026-06 | NVIDIA 发布 Cosmos 3，开放权重；可生成机器人动作数据（关节角、轨迹），而不仅是视频 | [personastack](https://ainews.personastack.ai/posts/world-models-predict-action-physical-ai-2026)、ctaio | 世界模型从"生成场景"转向"预测动作"，直接服务机器人训练 |
 | 2026-05-19 | Project Genie 接入 Google 街景 | Wikipedia | 真实世界场景作为起点 |
-| 2026-03 | 【待核实】LeCun 的 AMI Labs 完成约 10.3 亿美元种子轮（另有报道为 5 亿欧元目标） | ctaio、[ai2.work](https://ai2.work/technology/world-models-in-2026-why-lecun-fei-fei-li-and-deepmind-bet-billions-on-3d-ai/) | JEPA 路线获得大额独立资金 |
-| 2026-03-24 | 【待核实】OpenAI 停止 Sora 产品，团队转向面向机器人的世界模拟 | ctaio | 纯视频生成作为产品的价值受质疑 |
+| 2026-03-09 | LeCun 的 AMI Labs 融资 10.3 亿美元（约 8.9 亿欧元），投前估值 35 亿美元；Cathay Innovation、Greycroft、Hiro Capital、HV Capital、Bezos Expeditions 领投，NVIDIA、三星、淡马锡、丰田等参投；总部巴黎 | [TechCrunch](https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/) | JEPA 路线获得欧洲有史以来最大规模的早期融资 |
+| 2026-03-24 | OpenAI 宣布关闭 Sora 的 iOS 应用、API 和 Sora.com，原因是优先把资金和算力投向企业产品；Sora 研究团队继续"专注于世界模拟研究以推进机器人"；与迪士尼的 10 亿美元合作随之终止（据称资金从未到账） | [Axios](https://www.axios.com/2026/03/24/openai-discontinue-sora-video-app) | 纯视频生成作为产品难以覆盖算力成本，研究转向机器人世界模拟 |
 | 2026-02 | Waymo 基于 Genie 3 推出 Waymo World Model，可输出激光雷达数据，用于模拟极端场景 | Wikipedia、ctaio | 世界模型首个大规模工业应用（自动驾驶仿真） |
 | 2026-01-29 | Project Genie 面向 Google AI Ultra 订阅用户上线（美国），单次 60 秒 | Wikipedia | 交互式世界生成首次面向消费者 |
 | 2025-12 | LeCun 离开 Meta，在巴黎创立 AMI Labs | ctaio、ai2.work | 潜空间预测路线独立化 |

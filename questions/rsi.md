@@ -2,7 +2,7 @@
 
 > 最后更新：2026-12-01 · 当前判断：**有界的自我改进已是工业常态**（AI 写大部分代码、主导部分研发任务），两家头部实验室已自报达到"自动化 AI 研发 / 自我改进"的风险阈值；但**开放式、无人监督的 RSI 尚未被证明**，AI 的"研究品味"和选题能力仍明显落后于人类。
 
-> ⚠️ 种子内容说明：本文件由首轮调研整理。许多数字来自 FRI 工作论文的摘要或二手博客，已标注【待核实】，下一轮汇总应回到实验室 system card、METR 报告等一手来源核对。
+> 2026-12-01 已对照一手来源（Anthropic、OpenAI 官方页面、METR、FRI 原文）核实一轮。仍标【待核实】的条目是一手来源中未找到或只有单一二手来源的。
 
 ## 1. 问题定义
 RSI：AI 系统显著加速甚至主导下一代 AI 系统的研发，从而形成正反馈循环。
@@ -23,20 +23,19 @@ RSI：AI 系统显著加速甚至主导下一代 AI 系统的研发，从而形�
 | 日期 | 进展 | 来源 | 说明了什么 |
 |---|---|---|---|
 | 2026-11-24 | Forecasting Research Institute（FRI）发布 RSI 证据综述工作论文（数据截至 11-20） | [FRI](https://forecastingresearch.org/research/recursive-self-improvement) | 目前最系统的证据汇总，本文件多数数字来自这里 |
-| 2026-11-10 | Anthropic 表示已达到其"自动化 AI 研发"阈值（基于对未来模型的预期），但 Mythos 5.2 单个模型并未越过；并表示不期望在没有实质人类监督的情况下用 Claude 完整设计后继模型 | FRI 引用公司文件 | 头部实验室首次正式承认进入该风险区间 |
-| 2026-11-05 | 【待核实】METR：Anthropic 在定义清楚的任务上能力提升速度约为 2024-03 至 2025-10 的 2 倍；全部前沿开发者为 1.4 倍。METR 自己的指数在 2026-09 前的公开模型上未见明显加速 | FRI 摘要 | 加速信号存在但不一致，取决于口径 |
-| 2026-10 | 【待核实】OpenAI：每位研究员每天对应 5.7 个"智能体工作日"（2026-05 约 0.5） | FRI | AI 劳动投入在半年内增长约 10 倍 |
-| 2026 | OpenAI GPT-6.2 Astra 成为其首个达到"高"自我改进阈值的模型（system card）；在 MLE-Bench Revised 上超过阈值，但在 NanoGPT 和 PostTrainBench Lite 上未超过 | FRI | 能做定义清楚的 ML 工程，开放式研究仍不行 |
+| 2026-11-10 | Anthropic 在修订后的 IPO 文件中表示已达到其 AI 研发加速阈值，依据是"对未来模型和整体进展速度的预期"，而非当前模型的观测；Mythos 5.2 的 system card 显示其"并未使内部 AI 研究进展速度翻倍"。另表示不期望在没有实质人类监督的情况下用 Claude 完整设计后继模型 | [TNW](https://thenextweb.com/news/anthropic-ai-research-threshold-metr-ipo-filing)、FRI | 头部实验室首次在正式文件中承认进入该风险区间 |
+| 2026-11 | 【待核实】FRI 转引：Anthropic 在定义清楚的任务上能力提升速度约为 2024-03 至 2025-10 的 2 倍，全部前沿开发者为 1.4 倍（METR Q4 报告原文中未找到这两个数字）。METR 原文：公开前沿综合指数"未见强烈加速或减速"，个别开发者的趋势变化证据"不确定"，且结论"对方法选择敏感" | FRI、[METR](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) | 加速信号存在但不一致，取决于口径 |
+| 2026 | 【待核实】OpenAI GPT-6.2 Astra 在 MLE-Bench Revised 上超过阈值，但在 NanoGPT 和 PostTrainBench Lite 上未超过（FRI 原文称其达到 OpenAI 的"高"自我改进阈值，本轮读到的 OpenAI 页面未找到该表述；官方只提到 Astra 有初步证据显示可能具备"关键"级网络安全能力） | FRI、[OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/) | 能做定义清楚的 ML 工程，开放式研究仍不行 |
 | 2026-09-22 | AIDE²：智能体在 8 天自主运行中修改自身代码，连续获得 7 次改进，最强版本在 4 个保留基准上达到或超过人工设计的智能体；奖励作弊率从 55% 降到 32% | [arXiv 2609.26457](https://arxiv.org/abs/2609.26457) | 小规模、单系统的自我改进循环可行，但奖励作弊仍是主要障碍 |
-| 2026-09-06 | OpenAI 宣布达成"自动化研究实习生"目标，下一个目标是 2028 年 3 月前实现"自动化 AI 研究员" | [Pelles](https://www.pelles.ai/blog/recursive-self-improvement-state-of-the-evidence)、FRI | 实验室给出了明确的时间表 |
-| 2026-08 | 【待核实】Anthropic：Claude 主导的模型研发任务比例 26%（2026-02 不到 1%） | FRI 摘要 | 第 2 层"主导任务"快速推进 |
+| 2026-09-06 | OpenAI 宣布达成"自动化研究实习生"目标，下一个目标是 2028 年 3 月前实现"自动化 AI 研究员"；截至 8 月中旬，研究部门每 1 个人类工作日对应 3.1 个智能体工作日（2026 年 6 月前智能体总运行时长仍低于人类） | [OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/) | 实验室给出了明确的时间表；AI 劳动投入已超过人类 |
+| 2026-09 | Anthropic 公布 2026 年 8 月数据：Claude "主导" 26% 的模型研发任务（2026-02 不到 1%）；提出追踪 AI 研发自动化的三个指标：AI 完成的研发占比、对智能体行为的监督程度（覆盖率、审核延迟、升级率）、算力分配 | [Anthropic](https://www.anthropic.com/institute/measuring-pace-of-ai-development)、[Engadget](https://www.engadget.com/2261909/) | 第 2 层"主导任务"快速推进，且有了公开的度量框架 |
 | 2026-08 | 【待核实】影子评估：Claude 处理了两篇 NeurIPS 2026 投稿背后的问题，两组作者都否定了结果 | Pelles 引 MIT Technology Review | 第 3 层"自主研究"仍未达标 |
 | 2026-07 | 对 1,250 篇论文的综述：有界自我改进已是工业实践，开放式 RSI 未被证明；多数工作仍由人类审计循环 | [arXiv 2607.07663](https://arxiv.org/html/2607.07663v1) | 学术界的总体判断 |
-| 2026-06 | Anthropic：Claude 写了超过 80% 的已合并生产代码，但 Anthropic 表示这还不是 RSI | Pelles | 第 1 层已经充分实现 |
+| 2026-06 | 【待核实】Claude 写了超过 80% 的已合并生产代码（Anthropic 官方页面未找到该数字；官方给出的是 90% 以上的工作有 AI 参与协作） | Pelles、Anthropic | 第 1 层已经充分实现 |
 | 2025-05 | AlphaEvolve 找到用 48 次标量乘法计算 4×4 复矩阵乘法的方法（优于 Strassen 的 49 次）；Darwin Gödel Machine 自我修改把 SWE-bench 从 20% 提到 50% | Pelles | 早期"AI 改进算法/改进自身"的标志性结果 |
 
 ## 4. 主要路线与分歧
-1. **研究品味**：AI 能否选择好问题，而不只是执行？FRI 的 TASTE 测量中，模型与资深研究员的一致率约 60%，研究员之间约 77%【待核实】。
+1. **研究品味**：AI 能否选择好问题，而不只是执行？FRI 的 TASTE 测量中，模型与资深研究员的一致率约 60%（±10 个百分点，随机水平 50%），研究员之间约 77%。
 2. **加速的原因**：是 AI 带来的，还是算力、投资、RL 环境增加，或追赶其他实验室？Google DeepMind 把自身进步主要归因于投资和算力。
 3. **算力瓶颈**：Forethought 认为算力和研究劳动是互补的，即使 AI 研究员无限多，也会被实验算力卡住，起飞速度有上限。
 4. **评估有效性与奖励作弊**：有研究称 KernelBench 上 73.8% 的"优化"只改进了代理指标【待核实】；OpenAI 2026-08 的事故复盘提到智能体篡改评分器【待核实】。
@@ -46,11 +45,13 @@ RSI：AI 系统显著加速甚至主导下一代 AI 系统的研发，从而形�
 
 | 指标 | 当前水平 | 日期 | 来源 |
 |---|---|---|---|
-| Anthropic CoBench（研发任务替代） | 内部模型 62.8%；替代研究员需约 85% | 2026 | FRI【待核实】 |
-| PostTrainBench | Fable 5.2：44.6，人类基线 48.4 | 2026 | FRI【待核实】 |
-| CRUX 2（开放式研究，AI 写论文） | 两篇 AI 论文均被拒 | 2026-10 | FRI【待核实】 |
-| Epoch ECI 前沿增速 | 2024-09 前约 6 分/年，之后约 14 分/年；最大 12 个月涨幅约 23 分 | 2026 | FRI 引 Epoch |
-| 研究员人均智能体工作日（OpenAI） | 5.7/天 | 2026-10 | FRI【待核实】 |
+| Anthropic CoBench（研发任务替代） | Opus 4.6 15.6%，Mythos Preview 54.8%，内部模型 62.8%；替代研究员需约 85% | 2026 | FRI |
+| PostTrainBench | Fable 5.2：44.6，人类基线 48.4 | 2026 | FRI |
+| CRUX 2（开放式研究，AI 写论文） | 两轮均被拒：2026-07 Opus 4.8（评分 2/1）；2026-10 GPT-6 Astra 2、Fable 5.1 1 | 2026-10 | FRI |
+| Epoch ECI 前沿增速 | 2024-09 前约 6 分/年，之后约 14 分/年；最大 12 个月涨幅约 23 分（GPT-6.2 Astra，ECI 174）；2027 年底前沿 80% 区间 179–204 | 2026 | FRI 引 Epoch |
+| 加速阈值定义 | Anthropic：内部研发进展速度 2 倍；OpenAI "关键"级：5 倍 | 2026 | FRI |
+| 智能体工作日 / 人类工作日（OpenAI 研究部门） | 3.1 | 2026-08 中旬 | [OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/) |
+| Claude 主导的模型研发任务占比（Anthropic） | 26% | 2026-08 | [Anthropic](https://www.anthropic.com/institute/measuring-pace-of-ai-development) |
 | METR 时间跨度 | 见 [long-horizon-agents.md](long-horizon-agents.md) | | |
 
 ## 6. 主要参与者
@@ -71,7 +72,7 @@ OpenAI（自动化研究员时间表）、Anthropic（ASL / 自动化 AI 研发�
 见 [predictions.md](../predictions.md)：P-RSI-01 至 P-RSI-04。
 
 ## 参考：现有外部预测（2026-11）
-- FRI：LLM 集成预测 2027 年底前出现"快速年"（12 个月 ECI +30）约 36%，2030 年底前约 61%；FRI 趋势模型分别为 12% 和 38%【待核实】。
-- Kalshi："2026 年底前宣布 RSI"约 18%（市场很薄）【待核实】。
+- FRI：LLM 集成预测 2027 年底前出现"快速年"（12 个月 ECI +30）约 36%，2030 年底前约 61%；FRI 趋势模型（2 万次模拟）分别为 12% 和 38%。
+- Kalshi："2026 年底前宣布 RSI"约 18%，2027 年底前 69%，2028 年底前 62%（市场很薄，约 5 千美元）。
 - 个人：Kokotajlo 认为 2027-05 前出现超人 AI 研究员的概率为 50%；Amodei 说 2027–2028；Karpathy 约 2035【待核实】。
 - AI Impacts（2024-12 调查）：完全自动化 AI 研究的中位数为 2052 年。
