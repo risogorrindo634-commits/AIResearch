@@ -24,3 +24,9 @@
 ## 二手分析（B/C）
 - Import AI（Jack Clark）、Interconnects（Nathan Lambert）、SemiAnalysis 等通讯
 - 相关 awesome 列表（如 awesome-rsi）作为线索索引
+
+## 推荐系统 / 用户行为预测（专题 [recsys/](recsys/README.md)）
+- arXiv：cs.IR（关键词：generative recommendation, semantic ID, recommendation scaling law, user behavior modeling, CTR prediction, sequential recommendation, LLM recommender）
+- 会议（A）：RecSys、KDD（ADS 工业赛道）、WWW、SIGIR、CIKM、WSDM
+- 工业技术博客与报告（A/B）：Engineering at Meta、Netflix TechBlog、Google Research、Pinterest Engineering、快手 OneRec 团队技术报告、字节跳动、阿里妈妈技术、美团技术团队
+- 开源代码与基准（A）：xai-org/x-algorithm、TorchRec、FuxiCTR/BARS、RecBole、Kwai26 等公开数据集
