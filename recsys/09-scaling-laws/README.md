@@ -16,11 +16,11 @@
 | 2024 | Wukong [arXiv](https://arxiv.org/abs/2403.02545) | Meta | 堆叠 FM 结构，在两个数量级以上的算力范围内保持 scaling | **开创性**：首次在排序模型上展示清晰 scaling law |
 | 2024 | HSTU [arXiv](https://arxiv.org/abs/2402.17152) | Meta | 生成式推荐质量随训练算力呈幂律，跨三个数量级，接近 GPT-3 / LLaMA-2 规模的算力 | **开创性**：推荐进入"大模型时代"的标志 |
 | 2024 | Scaling New Frontiers [arXiv](https://arxiv.org/abs/2412.00714) | Meta | 分析 HSTU 类大推荐模型的 scaling 行为与工程要素 | 系统化总结 |
-| 2025 | LUM [arXiv](https://arxiv.org/abs/2502.08309) | 阿里 | 生成式预训练大用户模型，扩到 70 亿参数仍有收益【参数规模待核实】 | 用户模型侧的 scaling |
+| 2025 | LUM [arXiv](https://arxiv.org/abs/2502.08309) | 阿里 | 生成式预训练大用户模型；摘要称可扩展到 7B 参数，效率实验覆盖 0.5B–14B，线上部署版本约 0.3B | 用户模型侧的 scaling；淘宝搜索广告线上 CTR +2.9%、RPM +1.2% |
 | 2025 | RankMixer [arXiv](https://arxiv.org/abs/2507.15551) | 字节跳动 | 硬件感知的排序骨干，把稠密参数扩大约两个数量级而延迟基本不变 | 证明"提高 MFU"是 scaling 的前提 |
 | 2025 | OneRec 技术报告 [arXiv](https://arxiv.org/abs/2506.13695) | 快手 | 10 倍算力、在一定范围内观察到 scaling law | 生成式推荐的工业 scaling 证据 |
 | 2026-01 | LLaTTE [arXiv](https://arxiv.org/abs/2601.20083) | Meta | 广告序列模型的幂律 scaling；**语义特征是 scaling 的前提** | 输入表示决定能否 scale |
-| 2026-02 | ULTRA-HSTU [arXiv](https://arxiv.org/abs/2602.16986) | Meta【据作者推断】 | 软硬件协同设计"弯曲 scaling 曲线"：训练 scaling 效率 >5 倍、推理 21 倍 | 关注 scaling 的**斜率与成本** |
+| 2026-02 | ULTRA-HSTU [arXiv](https://arxiv.org/abs/2602.16986) | Meta | 软硬件协同设计"弯曲 scaling 曲线"：训练 scaling 效率 >5 倍、推理 21 倍 | 关注 scaling 的**斜率与成本** |
 | 2026 | 合成数据 scaling law [arXiv](https://arxiv.org/abs/2602.07298) | Meta | 推荐 LLM 在合成课程上呈现幂律；用户交互历史数据的 scaling 指数约 0.45–0.59，协同数据约 0.35，物品文本约 0.15 | 不同数据类型的 scaling 效率差异很大 |
 | 2026-10 | GEM 规模化更新 [Engineering at Meta](https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/) | Meta | Kunlun 结构在同等算力下性能为 Interformer 的 2 倍；模型复杂度增长 2.5 倍；端到端训练 MFU 翻倍到 20%–25% | 工业界持续投入 scaling 的直接证据 |
 

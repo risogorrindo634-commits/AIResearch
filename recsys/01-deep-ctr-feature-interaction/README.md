@@ -37,7 +37,7 @@
 | 2023 | FinalMLP [arXiv](https://arxiv.org/abs/2304.00902) | 华为诺亚 | 两个带特征选择的 MLP 流 + 双线性融合 | 证明精心设计的 MLP 即可达到 SOTA，再次说明结构红利见顶 |
 | 2024 | Wukong [arXiv](https://arxiv.org/abs/2403.02545) | Meta | 堆叠因子分解机（FM block）作为可扩展交叉骨干 | 首次在推荐排序模型上展示跨两个数量级的 scaling law，见 [09-scaling-laws](../09-scaling-laws/) |
 | 2025 | RankMixer [arXiv](https://arxiv.org/abs/2507.15551) | 字节跳动（抖音） | 面向 GPU 的 token mixing + 逐 token FFN/MoE，替代异构手工交叉模块 | 把排序模型 MFU 提到大模型量级、参数扩到十亿级，强调"硬件友好"本身就是创新 |
-| 2025 | OneTrans 【待核实 arXiv 编号】[arXiv 检索](https://arxiv.org/search/?query=OneTrans+recommendation&searchtype=all) | 字节跳动 | 把序列建模与特征交叉统一进一个 Transformer | 交叉与序列两条线开始合流 |
+| 2025 | OneTrans [arXiv](https://arxiv.org/abs/2510.26104) | 字节跳动、南洋理工大学 | 一个因果 Transformer 把序列特征和非序列特征当作同一个 token 流处理；序列 token 共享参数、非序列 token 各自独立参数；金字塔式逐层裁剪序列 token，跨请求复用用户侧 KV cache | 交叉与序列两条线合流；线上 A/B 人均 GMV +5.68% |
 
 ## 4. 思想脉络
 1. **从人工交叉到自动交叉**：GBDT+LR → FM → Wide&Deep → DeepFM，目标是去掉人工特征工程。

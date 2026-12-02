@@ -15,7 +15,7 @@
 | 2020 | NCF vs MF 再审视 [arXiv](https://arxiv.org/abs/2005.09683) | Google | 调好的点积 MF 优于 NCF 的 MLP 交互；MLP 学点积很难 | 质疑"MLP 替代内积"这一流行做法 |
 | 2020 | On Sampled Metrics [DOI](https://doi.org/10.1145/3394486.3403226) | Google | 用"1 正例 + 少量随机负例"计算的指标与全量指标不一致，可能改变模型排名 | KDD 2020 最佳论文；推动全量排序评估 |
 | 2020 | BARS / 开放 CTR 基准 [arXiv](https://arxiv.org/abs/2009.05794) | 华为诺亚 | 统一调参后，大量 CTR 模型差距很小 | CTR 结构红利见顶的证据，见 [01](../01-deep-ctr-feature-interaction/) |
-| 2022 | 序列推荐的数据泄漏与评估协议（多篇）【待核实代表链接】 | 多家 | 按用户留一切分会造成时间泄漏；SASRec 换交叉熵损失可追平后续模型 | 序列推荐基线需要重新校准，见 [03](../03-sequential-recommendation/) |
+| 2020–2023 | 数据泄漏研究 [arXiv](https://arxiv.org/abs/2010.11060)；BERT4Rec 系统复现 [arXiv](https://arxiv.org/abs/2207.07483)；"Turning Dross Into Gold Loss" [arXiv](https://arxiv.org/abs/2309.07602) | 南洋理工、格拉斯哥大学等 | 按用户留一切分会造成时间泄漏；SASRec 换交叉熵损失可追平后续模型 | 序列推荐基线需要重新校准，见 [03](../03-sequential-recommendation/) |
 | 2026-07 | Kwai26 数据集（随 Multi-Decoder OneRec 发布）[arXiv](https://arxiv.org/abs/2607.26500v1) | 快手 | 13.1 亿条原始物品级记录，2503 万个物品带语义 ID | 学术界难得的工业规模生成式推荐基准【需关注后续使用情况】 |
 
 ## 3. 主要结论

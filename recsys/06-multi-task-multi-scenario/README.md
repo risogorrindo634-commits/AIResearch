@@ -15,14 +15,14 @@
 | 2018 | ESMM [arXiv](https://arxiv.org/abs/1804.07931) | 阿里妈妈 | 在全曝光空间建模 pCTCVR = pCTR × pCVR，间接学习 CVR | **开创性**：解决 CVR 样本选择偏差与稀疏，"行为链路"建模的起点 |
 | 2018 | MMoE [DOI](https://doi.org/10.1145/3219819.3220007) | Google | 多个共享专家 + 每个任务独立门控 | **开创性**：多任务推荐的事实标准结构 |
 | 2019 | YouTube "下一个看什么" [DOI](https://doi.org/10.1145/3298689.3346997) | Google | MMoE 做多目标排序 + 浅层塔建模位置偏差 | MMoE 的大规模落地；位置偏差与多任务结合 |
-| 2019 | 帕累托多目标推荐【待核实链接】 | 阿里 | 用 PE-LTR 求解多目标的帕累托最优权重 | 多目标权衡的优化视角 |
+| 2019 | 帕累托高效多目标推荐（PE-LTR）[DOI](https://doi.org/10.1145/3298689.3346998) | 阿里（RecSys 2019） | 用 PE-LTR 求解多目标的帕累托最优权重 | 多目标权衡的优化视角 |
 | 2020 | PLE [DOI](https://doi.org/10.1145/3383313.3412236) | 腾讯（PCG） | 任务专属专家 + 共享专家，渐进式分层抽取 | 缓解跷跷板现象；RecSys 2020 最佳长论文 |
 | 2021 | STAR [arXiv](https://arxiv.org/abs/2101.11427) | 阿里妈妈 | 星形拓扑：共享中心参数 + 各场景专属参数（逐元素相乘） | 多场景统一模型 |
 | 2021 | AITM [arXiv](https://arxiv.org/abs/2105.08489) | 美团 | 自适应信息迁移，建模曝光→点击→购买的多步转化依赖 | 序列依赖的多任务 |
 | 2022 | ESCM² [arXiv](https://arxiv.org/abs/2204.05125) | 阿里 | 用反事实（IPS/DR）正则修正 ESMM 的 CVR 估计偏差 | 多任务与因果去偏结合，见 [11](../11-debiasing-causal/) |
 | 2023 | PEPNet [arXiv](https://arxiv.org/abs/2302.01115) | 快手 | 个性化参数网络同时处理多任务和多场景 | 统一多任务 + 多场景 |
 | 2025 | Meta GEM [Engineering at Meta](https://engineering.fb.com/2025/11/10/ml-applications/metas-generative-ads-model-gem-the-central-brain-accelerating-ads-recommendation-ai-innovation/) | Meta | 一个中心化广告基础模型覆盖各广告位与目标，通过知识迁移服务垂直模型 | 多场景多任务"大一统"；2026-10 更新报告转化 +18.9%、广告 CTR +12%（跨广告面）[2026 博客](https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/) |
-| 2026-07 | Multi-Decoder OneRec [arXiv](https://arxiv.org/abs/2607.26500v1) | 快手【机构据作者推断】 | 共享用户上下文 + 每个目标一个 LoRA 专家解码器 + 梯度路由；推理按配额约束束搜索 | 多目标在生成式推荐中的可控实现；线上 App 时长 +0.37%、7 日留存 +0.19%、新内容冷启动 +2.09% |
+| 2026-07 | Multi-Decoder OneRec [arXiv](https://arxiv.org/abs/2607.26500v1) | 快手 | 共享用户上下文 + 每个目标一个 LoRA 专家解码器 + 梯度路由；推理按配额约束束搜索 | 多目标在生成式推荐中的可控实现；线上 App 时长 +0.37%、7 日留存 +0.19%、新内容冷启动 +2.09% |
 
 ## 3. 思想脉络
 1. **结构**：共享底层（hard sharing）→ MMoE → PLE → 个性化参数（PEPNet）→ 中心基础模型 + 下游迁移（GEM）。

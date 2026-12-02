@@ -22,8 +22,8 @@
 | 2019 | Top-K 离策略修正 REINFORCE [arXiv](https://arxiv.org/abs/1812.02353) | Google（YouTube） | 在数百万动作空间上用策略梯度，带重要性加权的离策略修正和 Top-K 修正 | **开创性**：首个公开的超大规模生产 RL 推荐系统 |
 | 2019 | SlateQ [arXiv](https://arxiv.org/abs/1905.12767) | Google | 把推荐列表（slate）的 Q 值分解为单物品 Q 值 | 解决组合动作空间 |
 | 2019 | RecSim [arXiv](https://arxiv.org/abs/1909.04847) | Google | 可配置的推荐 RL 模拟平台 | 研究基础设施 |
-| 2023 | 两阶段约束 Actor-Critic（观看时长 + 约束）[arXiv](https://arxiv.org/abs/2302.01680) 【编号待核实】 | 快手 | 在优化观看时长的同时约束点赞、分享等交互目标 | 约束 RL 在短视频多目标中的落地 |
-| 2023–2024 | 留存优化 RL（多篇，以快手为代表）【待核实】 | 快手等 | 直接以用户回访/留存为奖励 | 长期价值从代理指标走向直接优化 |
+| 2023 | 两阶段约束 Actor-Critic（观看时长 + 约束）[arXiv](https://arxiv.org/abs/2302.01680) | 快手 | 在优化观看时长的同时约束点赞、分享等交互目标 | 约束 RL 在短视频多目标中的落地 |
+| 2023 | 十亿级短视频推荐的留存强化学习（RLUR）[arXiv](https://arxiv.org/abs/2302.01724) | 快手（WWW 2023） | 把留存建模为无限视界请求级 MDP，直接以用户回访为奖励 | 长期价值从代理指标走向直接优化 |
 | 2025 | OneRec 偏好对齐 [arXiv](https://arxiv.org/abs/2506.13695) | 快手 | 奖励模型 + GRPO 类算法对生成式推荐做对齐 | 把 LLM 的 RLHF 方法搬进推荐，见 [07](../07-generative-recommendation/) |
 | 2026 | Multi-Decoder OneRec [arXiv](https://arxiv.org/abs/2607.26500v1) | 快手 | 观看时长目标使用 KL 正则的策略优化 | 多目标 RL 与生成式推荐结合 |
 

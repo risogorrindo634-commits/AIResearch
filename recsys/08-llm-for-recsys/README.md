@@ -23,13 +23,13 @@ LLM 提供了世界知识、语言理解、推理和交互能力，问题是如�
 | 年份 | 工作 | 机构 | 核心想法 | 意义 |
 |---|---|---|---|---|
 | 2022 | P5 [arXiv](https://arxiv.org/abs/2203.13366) | 罗格斯大学 | 多种推荐任务统一为自然语言提示，T5 预训练 | 统一推荐任务的"语言化" |
-| 2023 | ChatGPT 推荐能力评估（多篇）【待核实代表链接】 | 多家 | 零样本 LLM 做排序 | 普遍结论：零样本有一定能力，但显著弱于在交互数据上训练的模型，且有位置/流行度偏差 |
+| 2023 | LLMRank：LLM 是零样本排序器 [arXiv](https://arxiv.org/abs/2305.08845) | 人民大学 | 零样本 LLM 做候选排序 | 普遍结论：零样本有一定能力，但显著弱于在交互数据上训练的模型，且有位置/流行度偏差 |
 | 2023 | TALLRec [arXiv](https://arxiv.org/abs/2305.00447) | 中科大 | 少量推荐数据 LoRA 指令微调 LLaMA | 低资源场景下指令微调有效 |
 | 2023 | RecAgent [arXiv](https://arxiv.org/abs/2306.02552) | 人民大学 | 基于 LLM 智能体的用户行为模拟沙盒 | 用户模拟器路线 |
 | 2023 | Agent4Rec [arXiv](https://arxiv.org/abs/2310.10108) | 新加坡国立大学等 | 1000 个 LLM 智能体模拟用户与推荐系统交互 | 研究过滤气泡、离线评估代理 |
 | 2023 | LC-Rec [arXiv](https://arxiv.org/abs/2311.09049) | 人民大学 | 语义 ID 注入 LLM + 协同对齐任务 | 语言与协同语义融合 |
 | 2024 | HLLM [arXiv](https://arxiv.org/abs/2409.12740) | 字节跳动 | 物品 LLM + 用户 LLM 的层次结构 | 预训练 LLM 权重对序列推荐有帮助，且有一定 scaling 表现 |
-| 2025 | LinkedIn 360Brew [arXiv](https://arxiv.org/abs/2501.16450) 【编号待核实】 | LinkedIn | 一个 150B 级别的解码器模型，用文本化特征统一多个排序任务 | 用一个大模型替代多个任务专用排序模型的尝试 |
+| 2025 | LinkedIn 360Brew [arXiv](https://arxiv.org/abs/2501.16450) | LinkedIn | 150B 参数的仅解码器模型，在 LinkedIn 数据上训练，用文本化特征统一多个排序任务（注：arXiv 页面显示该论文已被作者撤回，原因是许可问题） | 用一个大模型替代多个任务专用排序模型的尝试 |
 | 2026 | 合成数据驱动的推荐 LLM scaling law [arXiv](https://arxiv.org/abs/2602.07298) | Meta | 分层合成课程（物品-文本对齐、协同规则、随机游走生成的合成用户历史），Qwen3 0.6B–8B 持续预训练 | 论文称首次得到推荐 LLM 的清晰 scaling law；合成数据训练的序列模型 Recall 优于真实数据训练。ICML 2026 |
 | 2026-06 | OneReason [arXiv](https://arxiv.org/abs/2606.06260) | 快手 | 8B 推荐推理模型，基本保持 Qwen3-8B 的通用能力 | 推荐专用推理模型，见 [07](../07-generative-recommendation/) |
 

@@ -40,7 +40,7 @@
 | 2022 | Monolith 实时训练；P5；SimGCL；D2Q 时长去偏；DHEN；PinnerFormer | [14](14-systems-infra/) [08](08-llm-for-recsys/) [11](11-debiasing-causal/) |
 | 2023 | **TIGER**（语义 ID 生成式检索）；TWIN；PEPNet；TALLRec；LLM 用户模拟器；嵌入塌缩；序列推荐 scaling law | [07](07-generative-recommendation/) [02](02-user-behavior-modeling/) [08](08-llm-for-recsys/) [09](09-scaling-laws/) |
 | 2024 | **HSTU**（1.5 万亿参数、推荐 scaling law）；**Wukong**；TWIN V2；HLLM | [07](07-generative-recommendation/) [09](09-scaling-laws/) |
-| 2025 | **OneRec**（快手端到端生成式推荐替代级联）；RankMixer；LUM；MTGR；Netflix 推荐基础模型；**Meta GEM** | [07](07-generative-recommendation/) [09](09-scaling-laws/) [06](06-multi-task-multi-scenario/) |
+| 2025 | **OneRec**（快手端到端生成式推荐替代级联）、OneRec-V2；RankMixer、OneTrans；LUM；MTGR；Netflix 推荐基础模型；**Meta GEM** | [07](07-generative-recommendation/) [09](09-scaling-laws/) [06](06-multi-task-multi-scenario/) |
 | 2026 | X 开源 Grok 驱动的信息流排序器（1 月）；LLaTTE、ULTRA-HSTU（Meta）；合成数据推荐 LLM scaling law；OneReason（推荐+推理，6 月）；Multi-Decoder OneRec + Kwai26 数据集（7 月）；GEM 规模化（10 月）；RecoGEM 生成式推荐服务系统（11 月） | [07](07-generative-recommendation/) [09](09-scaling-laws/) [08](08-llm-for-recsys/) [14](14-systems-infra/) |
 
 ## 4. 子目录索引

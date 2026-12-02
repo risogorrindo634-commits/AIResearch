@@ -14,7 +14,7 @@
 | 年份 | 工作 | 机构 | 核心想法 | 意义 |
 |---|---|---|---|---|
 | 2018 | PinSage [arXiv](https://arxiv.org/abs/1806.01973) | Pinterest、斯坦福 | 基于随机游走的邻居采样 + GraphSAGE 式卷积，MapReduce 推理 | **开创性**：首个数十亿规模的工业 GNN 推荐系统 |
-| 2018 | 阿里 EGES（图嵌入 + 辅助信息）【待核实链接】 | 阿里 | 在物品会话图上随机游走 + 侧信息加权嵌入 | 解决冷启动物品嵌入，工业召回常用 |
+| 2018 | EGES（Billion-scale Commodity Embedding）[arXiv](https://arxiv.org/abs/1803.02349) | 阿里（KDD 2018） | 在物品会话图上随机游走 + 侧信息加权嵌入 | 解决冷启动物品嵌入，工业召回常用 |
 | 2019 | NGCF [arXiv](https://arxiv.org/abs/1905.08108) | 新加坡国立大学 | 在用户-物品图上传播嵌入，显式编码高阶协同信号 | 学术 GNN 推荐的起点 |
 | 2019 | KGAT [arXiv](https://arxiv.org/abs/1905.07854) | 新加坡国立大学 | 知识图谱 + 用户物品图的注意力传播 | 知识图谱推荐代表作 |
 | 2019 | SR-GNN [arXiv](https://arxiv.org/abs/1811.00855) | 中科院自动化所 | 会话图 + GNN | 会话推荐，见 [03](../03-sequential-recommendation/) |

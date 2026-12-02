@@ -23,13 +23,13 @@
 | 2023 | LC-Rec [arXiv](https://arxiv.org/abs/2311.09049) | 人民大学 | 把语义 ID 作为新 token 注入 LLM，并做语言-协同对齐任务 | LLM 与语义 ID 结合 |
 | 2024 | HSTU（Actions Speak Louder than Words）[arXiv](https://arxiv.org/abs/2402.17152) | Meta | 把检索和排序都重写为序列转导；新注意力结构 HSTU，模型达 1.5 万亿参数 | **开创性**：首次在十亿用户级平台展示推荐模型的 scaling law 与大幅线上收益（论文报告线上 A/B +12.4%） |
 | 2025-02 | OneRec [arXiv](https://arxiv.org/abs/2502.18965) | 快手 | 编解码器生成整个推荐会话（session-wise generation）+ 基于奖励模型的偏好对齐 | 首个替代级联系统的工业生成式推荐 |
-| 2025-03 | Netflix 推荐基础模型 [Netflix TechBlog](https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39) 【链接待核实】 | Netflix | 用户交互的 LLM 式自回归基础模型，作为下游多个推荐模型的共享表示 | "推荐基础模型"思路被流媒体平台采纳 |
-| 2025-05 | MTGR [arXiv](https://arxiv.org/abs/2505.18654) 【编号待核实】 | 美团 | 在生成式架构中保留交叉特征，兼容现有特征体系 | 生成式与判别式特征体系的折中 |
+| 2025-03 | Netflix 推荐基础模型 [Netflix TechBlog](https://netflixtechblog.com/foundation-model-for-personalized-recommendation-1a0bd8e02d39)（Ko-Jen Hsiao、Yesu Feng、Sudarshan Lamkhede） | Netflix | 用户交互的 LLM 式自回归基础模型，作为下游多个推荐模型的共享表示 | "推荐基础模型"思路被流媒体平台采纳 |
+| 2025-05 | MTGR [arXiv](https://arxiv.org/abs/2505.18654) | 美团 | 基于 HSTU 架构，同时保留原 DLRM 的特征（含交叉特征）；用户级样本压缩提升扩展效率，配合 Group-Layer Normalization 与动态掩码 | 生成式与判别式特征体系的折中 |
 | 2025-06 | OneRec 技术报告 [arXiv](https://arxiv.org/abs/2506.13695) | 快手 | RQ-Kmeans 分词器 + 编解码器 + GRPO 式强化学习对齐 | 训练/推理 MFU 23.7%/28.8%（原排序模型 4.6%/11.2%），运营成本降至传统链路的 10.6%，承担约 25% QPS；快手/快手极速版 App 停留时长 +0.54%/+1.24% |
-| 2025-08 | OneRec-V2 [arXiv](https://arxiv.org/abs/2508.20900) 【编号待核实】 | 快手 | 仅解码器（lazy decoder）结构降低计算，偏好对齐使用真实用户反馈 | 进一步降低成本、扩大规模 |
+| 2025-08 | OneRec-V2 [arXiv](https://arxiv.org/abs/2508.20900) | 快手 | Lazy Decoder-Only 结构（摘要称总计算量减少 94%）；用真实用户交互做偏好对齐，采用时长感知的奖励塑形和自适应比例裁剪 | 规模扩到 8B 参数，进一步降低成本 |
 | 2025-11 | Meta GEM [Engineering at Meta](https://engineering.fb.com/2025/11/10/ml-applications/metas-generative-ads-model-gem-the-central-brain-accelerating-ads-recommendation-ai-innovation/) | Meta | 生成式广告推荐基础模型，向下游模型迁移知识 | 广告领域最大规模的推荐基础模型之一，见 [06](../06-multi-task-multi-scenario/) |
 | 2026-01 | X 开源 "For You" 推荐算法 [TechCrunch](https://techcrunch.com/2026/01/20/x-open-sources-its-algorithm-while-facing-a-transparency-fine-and-grok-controversies/)、[GitHub](https://github.com/xai-org/x-algorithm) | X / xAI | 候选来自关注内与关注外，排序"完全依赖"基于 Grok 的 Transformer，不使用手工相关性特征 | 首个公开代码的 LLM 骨干信息流排序器（X 未公布效果指标） |
-| 2026-06 | OneReason 技术报告 [arXiv](https://arxiv.org/abs/2606.06260) | 快手 | 让生成式推荐"先思考再回答"：物品 token 感知 + 思维链 + 先专精后统一的 RL | 推理能力进入推荐；报告了离线消融，线上收益未在摘要中给出【待核实】 |
+| 2026-06 | OneReason 技术报告 [arXiv](https://arxiv.org/abs/2606.06260) | 快手 | 让生成式推荐"先思考再回答"：物品 token 感知 + 思维链 + 先专精后统一的 RL | 推理能力进入推荐；摘要称思考模式在快手多个真实业务基准上优于非思考模式。论文第 9 节有线上实验，本轮未能抽取到具体数字（PDF 抽取被截断） |
 | 2026-07 | Multi-Decoder OneRec [arXiv](https://arxiv.org/abs/2607.26500v1) | 快手 | 多目标 LoRA 解码器 + 约束束搜索；发布 Kwai26 数据集（13.1 亿条交互记录） | 可控多目标生成，见 [06](../06-multi-task-multi-scenario/) |
 | 2026-11 | RecoGEM [arXiv](https://arxiv.org/abs/2611.12296) | 快手、港大、人大、北大 | 生成式推荐专用推理服务系统：运行时与引擎解耦、行分块自注意力、两阶段 top-K | 已上线 9 个月以上、服务约 4 亿日活；集群 MFU 55.3%、峰值 6 万 QPS。说明**推理服务**是生成式推荐落地的关键瓶颈之一 |
 

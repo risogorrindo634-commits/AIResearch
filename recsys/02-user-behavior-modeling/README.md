@@ -29,7 +29,7 @@
 | 2024 | HSTU [arXiv](https://arxiv.org/abs/2402.17152) | Meta | 把推荐重写为序列转导任务，直接对完整行为序列（含动作类型）做生成式训练 | 不再依赖人工统计特征；详见 [07](../07-generative-recommendation/)、[09](../09-scaling-laws/) |
 | 2025 | LUM [arXiv](https://arxiv.org/abs/2502.08309) | 阿里 | 三步范式：生成式预训练大用户模型 → 抽取用户表示 → 注入传统判别式排序模型 | 大用户模型与现有排序栈"兼容式"结合 |
 | 2026-01 | LLaTTE [arXiv](https://arxiv.org/abs/2601.20083) | Meta | LLM 风格潜变量 Transformer；两阶段：重计算放到异步上游用户模型 | 报告广告序列建模的幂律 scaling，语义特征是 scaling 的前提；Facebook Feed 和 Reels 转化 +4.3% |
-| 2026-02 | ULTRA-HSTU [arXiv](https://arxiv.org/abs/2602.16986) | Meta【机构据作者推断】 | 输入序列设计、稀疏注意力与模型拓扑的软硬件协同设计 | 摘要称训练 scaling 效率提高 5 倍以上、推理 21 倍；线上消费与互动 +4%~8% |
+| 2026-02 | ULTRA-HSTU [arXiv](https://arxiv.org/abs/2602.16986) | Meta | 输入序列设计、稀疏注意力与模型拓扑的软硬件协同设计 | 摘要称训练 scaling 效率提高 5 倍以上、推理 21 倍；线上消费与互动 +4%~8% |
 
 ## 3. 思想脉络
 1. **候选感知**（DIN）：用户表示不是固定向量，而是随候选变化。这是排序与召回在用户建模上的根本区别（召回的双塔无法做到，见 [05](../05-retrieval-two-tower-ann/)）。
