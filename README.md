@@ -12,12 +12,19 @@
 | 递归自我改进（RSI） | [questions/rsi.md](questions/rsi.md) | 有界自我改进已是常态，头部实验室自报越过研发自动化阈值；开放式 RSI 未被证明 |
 | 长程智能体 | [questions/long-horizon-agents.md](questions/long-horizon-agents.md) | 可验证任务的时间跨度达数十小时、约 3.6 个月翻倍；瓶颈转向验证与判断力 |
 
-日志标签：`世界模型` `RSI` `长程智能体`
+日志标签：`世界模型` `RSI` `长程智能体` `推荐系统`
+
+## 专题调研
+
+| 专题 | 目录 | 一句话 |
+|---|---|---|
+| 用户行为预测与推荐系统（2016–） | [recsys/](recsys/README.md) | 14 个方向的突破性工作与时间线；当前主线是生成式、可扩展的推荐基础模型能否取代多阶段级联 |
 
 ## 目录结构
 
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
+recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
 log/           按月进展日志 YYYY-MM.md，只追加
 predictions.md 预测记录：概率、截止日期、判定标准、结果
 reviews/       季度回顾 YYYY-QN.md（模板：templates/review.md）
