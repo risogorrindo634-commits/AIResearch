@@ -48,4 +48,4 @@
 - [ ] 跨平台/跨业务通用的用户基础模型是否可能？隐私与数据隔离如何处理？
 
 ## 6. 相关目录
-[01-深度 CTR](../01-deep-ctr-feature-interaction/) · [03-序列推荐](../03-sequential-recommendation/) · [07-生成式推荐](../07-generative-recommendation/) · [09-scaling-laws](../09-scaling-laws/)
+应用专题：[电信用户行为预测](../applications/telecom-user-behavior-prediction.md) · [01-深度 CTR](../01-deep-ctr-feature-interaction/) · [03-序列推荐](../03-sequential-recommendation/) · [07-生成式推荐](../07-generative-recommendation/) · [09-scaling-laws](../09-scaling-laws/)

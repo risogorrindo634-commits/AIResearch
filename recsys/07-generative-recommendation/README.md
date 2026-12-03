@@ -54,4 +54,4 @@
 - [ ] 学术界能否在公开数据上复现工业级生成式推荐的结论？
 
 ## 7. 相关目录
-[05-召回](../05-retrieval-two-tower-ann/) · [08-LLM 推荐](../08-llm-for-recsys/) · [09-scaling-laws](../09-scaling-laws/) · [14-系统与基础设施](../14-systems-infra/)
+应用专题：[电信用户行为预测](../applications/telecom-user-behavior-prediction.md) · [05-召回](../05-retrieval-two-tower-ann/) · [08-LLM 推荐](../08-llm-for-recsys/) · [09-scaling-laws](../09-scaling-laws/) · [14-系统与基础设施](../14-systems-infra/)
