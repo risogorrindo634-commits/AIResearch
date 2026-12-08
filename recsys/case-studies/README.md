@@ -1,0 +1,14 @@
+# 案例调研：头部公司的推荐系统
+
+按**公司**组织的深度案例，与按**技术方向**组织的 [recsys/](../README.md) 子目录互补：方向目录回答"这类方法怎么演进"，案例目录回答"一家公司把这些方法拼成了什么样的系统、为什么这么拼"。
+
+| 案例 | 目录 | 起点 | 一句话 |
+|---|---|---|---|
+| Meta | [meta/](meta/README.md) | [Long Memory Search Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/)（2026-12-04） | 保留召回-排序漏斗，走"中心基础模型 + 异步上游用户模型 + 轻量在线模型"的渐进路线；长历史分三档处理：万级事件进 Transformer、一年历史靠检索、基础模型表示缓存回放 |
+
+## 写作约定
+
+- 每个案例一个子目录：`README.md` 为正文，`sources.md` 为来源清单（每条一手来源及本文引用的数字）。
+- 正文统一包含：一句话判断、结论摘要、体系全景与时间线、分模块拆解、业务结果汇总、证据质量与争议、开放问题，以及对仓库已有应用专题（如 [电信用户行为预测](../applications/telecom-user-behavior-prediction.md)）的启示。
+- 公司自报数字按来源类型标注（论文 / 博客 / 财报）；来源之间矛盾时标注【待核实】。
+- 候选案例：快手（OneRec 系列）、字节（Monolith、HLLM、RankMixer）、Google/YouTube、Pinterest、阿里。
