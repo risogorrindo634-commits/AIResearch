@@ -64,3 +64,24 @@
 |---|---|---|---|
 | [Ranking Engineer Agent（REA）](https://engineering.fb.com/2026/03/17/developer-tools/ranking-engineer-agent-rea-autonomous-ai-system-accelerating-meta-ads-ranking-innovation/) | 博客 | 2026-03-17 | 六个模型平均精度提升为基线 2 倍；3 人完成 8 个模型的提案 |
 | [KernelEvolve](https://engineering.fb.com/2026/04/02/developer-tools/kernelevolve-how-metas-ranking-engineer-agent-optimizes-ai-infrastructure/) | 博客 | 2026-04-02 | 智能体优化推荐内核（本案例未展开） |
+
+## 6. 技术发展全景与生成式推荐专章补充来源
+
+| 来源 | 类型 | 日期 | 要点 |
+|---|---|---|---|
+| [Practical Lessons from Predicting Clicks on Ads at Facebook](https://ai.meta.com/research/publications/practical-lessons-from-predicting-clicks-on-ads-at-facebook/) | 论文 | 2014-08 | GBDT+LR 比单独方法好 3% 以上；7.5 亿日活、100 万广告主；历史行为特征最重要；NE 指标 |
+| [Instagram Explore（2019）](https://ai.meta.com/blog/powered-by-ai-instagrams-explore-recommender-system/) | 博客 | 2019-11-25 | IGQL、ig2vec；500→150→50→25 三段排序；每秒 650 亿特征、9,000 万次预测 |
+| [QR 组合嵌入（arXiv 1909.02107）](https://arxiv.org/abs/1909.02107) | 论文 | 2019 | 嵌入表压缩 |
+| [Facebook 搜索 EBR（arXiv 2006.11632）](https://arxiv.org/abs/2006.11632) | 论文 | 2020 | 统一嵌入双塔检索 |
+| [FAISS（arXiv 1702.08734）](https://arxiv.org/abs/1702.08734) | 论文 | 2017 | GPU 向量检索 |
+| [DLRM 软硬件协同（arXiv 2104.05158）](https://arxiv.org/abs/2104.05158) | 论文 | 2021 | GPU 集群训练万亿参数级推荐模型 |
+| [TorchRec](https://doi.org/10.1145/3523227.3547387) | 论文 | 2022 | 开源推荐训练库 |
+| [Meta Lattice（2023 博客）](https://ai.meta.com/blog/ai-ads-performance-efficiency-meta-lattice/) | 博客 | 2023-05 | Lattice 首次公布 |
+| [MTIA](https://ai.meta.com/blog/next-generation-meta-training-inference-accelerator-AI-MTIA/) | 博客 | 2024 | 自研推荐推理芯片 |
+| [MoL（arXiv 2306.04039）](https://arxiv.org/abs/2306.04039) | 论文 | 2023-06（KDD 2023） | 混合 logits 替代点积；HR 最多 +77.3%；单 GPU 1 亿物品 |
+| [HSNN（arXiv 2408.06653）](https://arxiv.org/abs/2408.06653) | 论文 | 2024-08 | 层次索引 + 模块化网络；召回 +10%、NE +1.46%；线上 +2.57%；生产两年以上 |
+| [Jagged Flash Attention](https://dl.acm.org/doi/10.1145/3640457.3688040) | 论文 | 2024（RecSys） | 变长序列注意力内核 |
+| [Scaling New Frontiers（arXiv 2412.00714）](https://arxiv.org/abs/2412.00714) | 论文 | 2024-12 | HSTU 类模型 scaling 分析 |
+| [HSTU 论文表 6、表 7](https://arxiv.org/abs/2402.17152) | 论文 | 2024 | 召回新增源 E/C-Task +6.2%/+5.0%，替换源 +5.1%/+1.9%；排序 +12.4%/+4.4%；DLRM 约 2,000 亿参数饱和；M-FALCON 微批 + KV cache |
+| [LLM 语义候选生成（arXiv 2605.21969）](https://arxiv.org/abs/2605.21969) | 论文 | 2026-05 | LLM 抽取广告属性建图扩展候选；顶线 +0.45%；A/A' 差异 −8.62% |
+| [Token parametrization（arXiv 2607.10016）](https://arxiv.org/abs/2607.10016) | 论文 | 2026-07 | GenRecs 博客引用，未展开【待核实】 |

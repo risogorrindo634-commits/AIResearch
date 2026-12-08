@@ -6,6 +6,15 @@
 
 本案例建立在 [02-用户行为序列建模](../../02-user-behavior-modeling/)、[07-生成式推荐](../../07-generative-recommendation/)、[09-Scaling Law](../../09-scaling-laws/)、[14-系统与基础设施](../../14-systems-infra/) 的基础上，补充了这些目录里没有展开的 Meta 内部体系结构、长历史建模的完整谱系，以及 2026 年下半年的新工作。第 12 节专门讨论对 [电信用户行为预测](../../applications/telecom-user-behavior-prediction.md) 的启示。
 
+**本案例共四个文件，建议阅读顺序**：
+
+| 文件 | 内容 | 适合 |
+|---|---|---|
+| [evolution.md](evolution.md) | **关键技术发展全景（2014–2026）**：六代演进（GBDT+LR → DLRM → 共享表示 → 序列化与生成式训练 → 中心基础模型 → LLM 化与长记忆），每代解决了什么、留下了什么；十条技术主线横向总结 | 先建立整体图景 |
+| [generative-recommendation.md](generative-recommendation.md) | **Meta 的生成式推荐是怎么做的**：HSTU 的数据重构、任务重构、生成式训练、注意力改造、M-FALCON 在线打分；语义 token 与生成式检索；LLM 推理与合成数据；为什么排序仍是判别式 | 想弄清"生成式"具体指什么 |
+| 本文（README.md） | 以长记忆检索为起点的模块级拆解：长历史六种手段、召回、排序、scaling、系统、业务结果、证据质量、对电信的启示 | 查细节和数字 |
+| [sources.md](sources.md) | 一手来源清单与引用数字 | 追溯来源 |
+
 **证据标注**：本文几乎所有数字都来自 Meta 自己。按来源分三类标注：**〔论文〕** arXiv 或会议技术报告，含方法细节和线上 A/B（相当于 [13](../../13-evaluation-reproducibility/) 的 B 级）；**〔博客〕** Engineering at Meta 或 Meta AI 博客，方法细节少、数字多为汇总口径；**〔财报〕** 季度财报讲稿或电话会，只给结果、不给方法。单一来源或来源之间相互矛盾的说法标注【待核实】。除非特别说明，"+x%"都指相对提升；NE（归一化交叉熵）越低越好，"NE −0.2%"表示改善。
 
 ---
@@ -126,6 +135,8 @@ Meta 广告排序模型的默认历史做法是 **LastN**：每个数据源只�
 Instagram Explore 2023 年的公开数字可作为漏斗量级参照：召回从数十亿中选出数百个候选（多路召回按可调权重混合）；一阶段排序是轻量双塔，被训练成预测二阶段排序的 Top-K（即蒸馏）；二阶段 MTML 模型对前 100 个打分；最后由价值模型按正负行为加权得到单一分数，再做业务和完整性规则重排；模型大约每小时增量微调 ([博客](https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/))。
 
 ### 2.3 演进时间线
+
+> 按时代展开的详细版（每代背景、关键技术、遗留问题）见 [evolution.md](evolution.md)。
 
 | 时间 | 事件 | 类别 |
 |---|---|---|
@@ -283,6 +294,10 @@ Kunlun 两个对长序列特别重要的技巧：**CompSkip** 让每层有选择
 ---
 
 ## 6. 生成式推荐与基础模型：Meta 的路线选择
+
+> 本节是摘要。HSTU 如何把召回和排序改写成序列转导、生成式训练如何摊销算力、M-FALCON 如何在线打分、语义 token 与生成式检索的进展，详见 [generative-recommendation.md](generative-recommendation.md)。
+
+Meta 的"生成式推荐"有三层含义：(A) **生成式训练**：HSTU 在序列每个位置预测下一个物品或动作，一次前向摊销整条序列，但在线排序仍是给候选打分（排序 E-Task +12.4%、召回 +6.2%）；(B) **生成式检索**：语义 token 编码内容与广告，在召回阶段生成候选，2026 年已覆盖 Facebook 一半 Reels 浏览；(C) **LLM 式生成与推理**：合成数据预训练、推理重排，仍在研究阶段。GEM 虽名为"生成式广告模型"，公开描述的是判别式 CTR/CVR 预测基础模型。
 
 | 层面 | Meta 的做法 | 与快手 OneRec 路线的对比 |
 |---|---|---|
