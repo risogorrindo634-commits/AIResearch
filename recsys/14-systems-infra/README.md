@@ -18,7 +18,7 @@
 | 2020 | Deep Hash Embedding [arXiv](https://arxiv.org/abs/2010.10784) | Google | 用多个哈希 + DNN 生成嵌入，不存储大表 | 无嵌入表方案 |
 | 2021 | Meta DLRM 软硬件协同设计 [arXiv](https://arxiv.org/abs/2104.05158) | Meta | 大规模 GPU 集群训练万亿参数推荐模型的经验 | 推荐训练从 CPU 参数服务器转向 GPU |
 | 2021 | Persia [arXiv](https://arxiv.org/abs/2111.05897) | 快手、苏黎世联邦理工 | 嵌入异步、稠密同步的混合训练，扩展到 100 万亿参数 | 超大规模稀疏训练 |
-| 2022 | Monolith [arXiv](https://arxiv.org/abs/2209.07663) | 字节跳动 | 无冲突哈希表 + 特征过期淘汰 + 分钟级在线训练与参数同步 | **实时推荐**的工业代表（抖音/TikTok 推荐的系统基础之一） |
+| 2022 | Monolith [arXiv](https://arxiv.org/abs/2209.07663) | 字节跳动 | 无冲突哈希表 + 特征过期淘汰 + 分钟级在线训练与参数同步 | **实时推荐**的工业代表（抖音/TikTok 推荐的系统基础之一）；设计细节与后续演变见 [字节案例](../case-studies/bytedance/README.md) |
 | 2022 | TorchRec [DOI](https://doi.org/10.1145/3523227.3547387) | Meta | PyTorch 推荐库，嵌入分片规划 | 开源推荐训练栈 |
 | 2022 | HugeCTR [arXiv](https://arxiv.org/abs/2210.08803) | NVIDIA | GPU 加速推荐训练与推理框架 | GPU 推荐生态 |
 | 2024 | HSTU 训练/推理优化 [arXiv](https://arxiv.org/abs/2402.17152) | Meta | 针对长序列的高效注意力内核、M-FALCON 推理时批量候选打分 | 生成式推荐系统工程 |
