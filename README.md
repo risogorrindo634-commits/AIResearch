@@ -22,6 +22,7 @@
 | 公司案例：Meta 推荐系统 | [recsys/case-studies/meta/](recsys/case-studies/meta/README.md) | 以长记忆检索为起点拆解 Meta 的召回、排序、长历史建模与基础模型路线，并给出对电信预测的启示 |
 | 公司案例：阿里巴巴推荐系统 | [recsys/case-studies/alibaba/](recsys/case-studies/alibaba/README.md) | 以长序列建模谱系为起点拆解阿里的召回、精排、多任务多场景、混排与大模型路线，与 Meta 横向对比，并给出对电信预测的启示 |
 | 公司案例：Pinterest 推荐系统 | [recsys/case-studies/pinterest/](recsys/case-studies/pinterest/README.md) | 以离线批量用户表示为主线拆解 Pinterest 的嵌入体系、终身序列、生成式召回与冷启动，对比 Meta，并给出对电信预测的启示 |
+| 公司案例：Google / YouTube 推荐系统 | [recsys/case-studies/google-youtube/](recsys/case-studies/google-youtube/README.md) | 以两阶段漏斗为起点拆解 Google 输出的经典组件（Wide & Deep、DCN、MMoE、logQ、REINFORCE）与 2025–2026 年的 Gemini 化（语义 ID、PLUM、TokenMinds），对比 Meta，并给出对电信预测的启示 |
 | 公司案例：Netflix 推荐系统 | [recsys/case-studies/netflix/](recsys/case-studies/netflix/README.md) | 以"为留存而推荐"为主线拆解订阅制推荐体系：代理奖励与延迟反馈预测、推荐基础模型 FM 及三种接入方式、LLM 排序器 GenRec、整页生成 GenPage、封面个性化与因果测量，对比 Meta GEM，并给出对电信流失预测的启示 |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
 
@@ -30,7 +31,7 @@
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
-  case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、netflix/）
+  case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、netflix/）
 deep-dives/    单项成果或基准的详细解读
 log/           按月进展日志 YYYY-MM.md，只追加
 predictions.md 预测记录：概率、截止日期、判定标准、结果
