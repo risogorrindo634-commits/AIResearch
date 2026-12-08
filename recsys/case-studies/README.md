@@ -6,10 +6,11 @@
 |---|---|---|---|
 | Meta | [meta/](meta/README.md) | [Long Memory Search Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/)（2026-12-04） | 保留召回-排序漏斗，走"中心基础模型 + 异步上游用户模型 + 轻量在线模型"的渐进路线；长历史分三档处理：万级事件进 Transformer、一年历史靠检索、基础模型表示缓存回放。含 2014–2026 技术发展全景、生成式推荐专章和 Mermaid 图解 |
 | 阿里巴巴 | [alibaba/](alibaba/README.md) | 长序列建模谱系：[DIN（2017）](https://arxiv.org/abs/1706.06978) → [MUSE（2025-12）](https://arxiv.org/abs/2512.07216) → [DNA（2026-11）](https://arxiv.org/abs/2611.25659) | 工业长序列"检索 + 注意力"范式（MIMN、SIM）的发源地，历史长度从几十条扩到 10 万条；大模型以"多点嵌入"方式进入漏斗：LLM 意图层（RecGPT）、生成式召回新增一路、生成式预训练服务判别式精排（LUM、GPSD、SORT）、生成式混排（UGR）。含 2012–2026 技术发展全景、生成式推荐专章、16 张 Mermaid 图解和与 Meta 的对比 |
+| Pinterest | [pinterest/](pinterest/README.md) | [PinnerFormer](https://arxiv.org/abs/2205.04507) 开创的离线批量用户表示路线，延伸到 PinFM、TransAct V2、UniPinRec（2025–2026） | "表示学习优先"：图、内容、查询、用户四类嵌入大多日批产出、全站复用，在线精排很小；用户历史拉长到两年 1–1.6 万条，生成式召回 PinRec 用稠密嵌入而非语义 ID 并已覆盖全站。含 2015–2026 技术发展全景、生成式推荐专章、16 张 Mermaid 图、与 Meta 的对比和对电信预测的启示 |
 
 ## 写作约定
 
 - 每个案例一个子目录：`README.md` 为正文，`sources.md` 为来源清单（每条一手来源及本文引用的数字）；可按需增加专题文件（如 Meta 和阿里的 `evolution.md` 技术发展全景、`generative-recommendation.md` 生成式推荐专章、`diagrams.md` Mermaid 图解）。
 - 正文统一包含：一句话判断、结论摘要、体系全景与时间线、分模块拆解、业务结果汇总、证据质量与争议、开放问题，以及对仓库已有应用专题（如 [电信用户行为预测](../applications/telecom-user-behavior-prediction.md)）的启示。
 - 公司自报数字按来源类型标注（论文 / 博客 / 财报）；来源之间矛盾时标注【待核实】。
-- 候选案例：快手（OneRec 系列）、字节（Monolith、HLLM、RankMixer）、Google/YouTube、Pinterest。
+- 候选案例：快手（OneRec 系列）、字节（Monolith、HLLM、RankMixer）、Google/YouTube。

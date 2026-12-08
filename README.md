@@ -21,6 +21,7 @@
 | 用户行为预测与推荐系统（2016–） | [recsys/](recsys/README.md) | 14 个方向的突破性工作与时间线；当前主线是生成式、可扩展的推荐基础模型能否取代多阶段级联 |
 | 公司案例：Meta 推荐系统 | [recsys/case-studies/meta/](recsys/case-studies/meta/README.md) | 以长记忆检索为起点拆解 Meta 的召回、排序、长历史建模与基础模型路线，并给出对电信预测的启示 |
 | 公司案例：阿里巴巴推荐系统 | [recsys/case-studies/alibaba/](recsys/case-studies/alibaba/README.md) | 以长序列建模谱系为起点拆解阿里的召回、精排、多任务多场景、混排与大模型路线，与 Meta 横向对比，并给出对电信预测的启示 |
+| 公司案例：Pinterest 推荐系统 | [recsys/case-studies/pinterest/](recsys/case-studies/pinterest/README.md) | 以离线批量用户表示为主线拆解 Pinterest 的嵌入体系、终身序列、生成式召回与冷启动，对比 Meta，并给出对电信预测的启示 |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
 
 ## 目录结构
@@ -28,7 +29,7 @@
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
-  case-studies/  公司案例调研（如 meta/、alibaba/）
+  case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/）
 deep-dives/    单项成果或基准的详细解读
 log/           按月进展日志 YYYY-MM.md，只追加
 predictions.md 预测记录：概率、截止日期、判定标准、结果
