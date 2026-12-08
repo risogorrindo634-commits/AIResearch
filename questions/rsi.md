@@ -22,6 +22,7 @@ RSI：AI 系统显著加速甚至主导下一代 AI 系统的研发，从而形�
 
 | 日期 | 进展 | 来源 | 说明了什么 |
 |---|---|---|---|
+| 2026-12-02 | Scale Labs 发布 RSI Bench：45 个 LLM 研发任务（10 个方向，约 60 位研究者出题），按"缩小基线到理论最优之间差距的比例"计分，最多 12 H100 小时/题、每题 3 次尝试。GPT-6.2 Astra 29.7 分居首，前四名 26–30 分；基础设施与系统类前四名缩小 39–44% 的差距，预训练类所有模型最高平均仅 6.2%。Scale 结论"RSI 还没到来" | [Scale Labs](https://labs.scale.com/blog/rsi-bench)、[排行榜](https://labs.scale.com/leaderboard/rsi-bench) | 首个以 RSI 命名、覆盖完整研发链条的公开基准；给"有界自我改进"一个可跟踪的量化基线，短板集中在预训练（详见 [deep-dives/rsi-bench.md](../deep-dives/rsi-bench.md)） |
 | 2026-11-24 | Forecasting Research Institute（FRI）发布 RSI 证据综述工作论文（数据截至 11-20） | [FRI](https://forecastingresearch.org/research/recursive-self-improvement) | 目前最系统的证据汇总，本文件多数数字来自这里 |
 | 2026-11-10 | Anthropic 在修订后的 IPO 文件中表示已达到其 AI 研发加速阈值，依据是"对未来模型和整体进展速度的预期"，而非当前模型的观测；Mythos 5.2 的 system card 显示其"并未使内部 AI 研究进展速度翻倍"。另表示不期望在没有实质人类监督的情况下用 Claude 完整设计后继模型 | [TNW](https://thenextweb.com/news/anthropic-ai-research-threshold-metr-ipo-filing)、FRI | 头部实验室首次在正式文件中承认进入该风险区间 |
 | 2026-11 | 【待核实】FRI 转引：Anthropic 在定义清楚的任务上能力提升速度约为 2024-03 至 2025-10 的 2 倍，全部前沿开发者为 1.4 倍（METR Q4 报告原文中未找到这两个数字）。METR 原文：公开前沿综合指数"未见强烈加速或减速"，个别开发者的趋势变化证据"不确定"，且结论"对方法选择敏感" | FRI、[METR](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) | 加速信号存在但不一致，取决于口径 |
