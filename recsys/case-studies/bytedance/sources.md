@@ -61,5 +61,5 @@
 
 ## 6. 用于对比的其他案例
 
-- 本仓库 [Meta 案例](../meta/README.md)、[阿里巴巴案例](../alibaba/README.md)、[Pinterest 案例](../pinterest/README.md)；快手案例见 PR #9（合并后位于 [../kuaishou/](../kuaishou/README.md)）。
+- 本仓库 [Meta 案例](../meta/README.md)、[阿里巴巴案例](../alibaba/README.md)、[Pinterest 案例](../pinterest/README.md)；[快手案例](../kuaishou/README.md)。
 - 快手 UniFormer（[arXiv 2606.27058](https://arxiv.org/abs/2606.27058)）：与 MixFormer 思路相近的统一排序骨干，作者全部为快手；用于第 10 节对比。

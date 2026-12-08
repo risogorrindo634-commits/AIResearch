@@ -33,7 +33,7 @@
 | 2026-07 | Multi-Decoder OneRec [arXiv](https://arxiv.org/abs/2607.26500v1) | 快手 | 多目标 LoRA 解码器 + 约束束搜索；发布 Kwai26 数据集（13.1 亿条交互记录） | 可控多目标生成，见 [06](../06-multi-task-multi-scenario/) |
 | 2026-11 | RecoGEM [arXiv](https://arxiv.org/abs/2611.12296) | 快手、港大、人大、北大 | 生成式推荐专用推理服务系统：运行时与引擎解耦、行分块自注意力、两阶段 top-K | 已上线 9 个月以上、服务约 4 亿日活；集群 MFU 55.3%、峰值 6 万 QPS。说明**推理服务**是生成式推荐落地的关键瓶颈之一 |
 
-> 其他值得追踪但本轮未逐一核实的工作：YouTube PLUM（用 Gemini 做生成式检索，已在 [Google / YouTube 案例](../case-studies/google-youtube/generative-recommendation.md) 中展开）、LinkedIn 360Brew（单一大模型做排序）、Pinterest 的生成式检索（已在 [Pinterest 案例](../case-studies/pinterest/generative-recommendation.md) 中展开）、字节 OneTrans / RankMixer（见 [01](../01-deep-ctr-feature-interaction/)；字节召回端的生成式工作 GEAR、OneTrans-V2 DCGR、Next-User 见 [字节案例](../case-studies/bytedance/generative-recommendation.md)）。
+> 其他值得追踪但本轮未逐一核实的工作：YouTube PLUM（用 Gemini 做生成式检索，已在 [Google / YouTube 案例](../case-studies/google-youtube/generative-recommendation.md) 中展开）、LinkedIn 360Brew（单一大模型做排序）、Pinterest 的生成式检索（已在 [Pinterest 案例](../case-studies/pinterest/generative-recommendation.md) 中展开）、快手 OneRec 系列的完整拆解（见 [快手案例](../case-studies/kuaishou/generative-recommendation.md)）、字节 OneTrans / RankMixer（见 [01](../01-deep-ctr-feature-interaction/)；字节召回端的生成式工作 GEAR、OneTrans-V2 DCGR、Next-User 见 [字节案例](../case-studies/bytedance/generative-recommendation.md)）。
 
 ## 4. 思想脉络
 1. **ID → 语义 ID**：随机 ID 无法泛化，纯文本 token 太长且丢失协同信号；语义 ID 是两者的折中，目前的分歧在于量化方法（RQ-VAE vs RQ-Kmeans）和码本是否融合协同信号。

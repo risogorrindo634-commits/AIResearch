@@ -520,4 +520,4 @@ LEMUR 的结论与 Pinterest 的 PinFM 一致：**冻结的预训练表示当特
 - [09-Scaling Law](../../09-scaling-laws/)：RankMixer、TokenMixer-Large 的扩展曲线
 - [14-系统与基础设施](../../14-systems-infra/)：Monolith
 - [电信用户行为预测](../../applications/telecom-user-behavior-prediction.md)
-- 其他案例：[Meta](../meta/README.md)、[阿里巴巴](../alibaba/README.md)、[Pinterest](../pinterest/README.md)、快手（PR #9，合并后见 [../kuaishou/](../kuaishou/README.md)）
+- 其他案例：[Meta](../meta/README.md)、[阿里巴巴](../alibaba/README.md)、[Pinterest](../pinterest/README.md)、[快手](../kuaishou/README.md)
