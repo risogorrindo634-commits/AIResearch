@@ -26,6 +26,7 @@
 | 公司案例：快手推荐系统 | [recsys/case-studies/kuaishou/](recsys/case-studies/kuaishou/README.md) | 以 OneRec 系列为起点拆解快手"用一个生成模型替换级联"的做法、证据边界与全业务扩张，与 Meta（保留级联）、阿里（大模型嵌入级联）对比，并给出对电信预测的启示 |
 | 公司案例：字节跳动 / TikTok 推荐系统 | [recsys/case-studies/bytedance/](recsys/case-studies/bytedance/README.md) | 以 Monolith 实时训练与无冲突嵌入表为起点，拆解字节的排序骨干（RankMixer 家族）、端到端长序列（1 万到 10 万条）、统一架构（OneTrans-V2）与召回端生成式，与 Meta、快手、阿里、Pinterest 对比，并给出对电信快变任务的启示 |
 | 公司案例：Netflix 推荐系统 | [recsys/case-studies/netflix/](recsys/case-studies/netflix/README.md) | 以"为留存而推荐"为主线拆解订阅制推荐体系：代理奖励与延迟反馈预测、推荐基础模型 FM 及三种接入方式、LLM 排序器 GenRec、整页生成 GenPage、封面个性化与因果测量，对比 Meta GEM，并给出对电信流失预测的启示 |
+| 公司案例：Spotify 推荐系统 | [recsys/case-studies/spotify/](recsys/case-studies/spotify/README.md) | 以"免费增值 + 订阅"的留存为主线拆解音频推荐：消费广度预测流失（泛听型最多低 25 个百分点）、跨品类冷启动（音乐→播客→有声书）、通用用户嵌入、长期奖励的渐进估计（Impatient Bandits、LOPE）、语义 ID 生成式召回 GLIDE 与统一模型 NEO、用户可操控推荐（Prompted Playlist、Taste Profile、对话智能体），对比 Netflix，并给出对电信预测的启示 |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
 
 ## 目录结构
@@ -33,7 +34,7 @@
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
-  case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/）
+  case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/、spotify/）
 deep-dives/    单项成果或基准的详细解读
 log/           按月进展日志 YYYY-MM.md，只追加
 predictions.md 预测记录：概率、截止日期、判定标准、结果
