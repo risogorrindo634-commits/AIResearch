@@ -6,10 +6,11 @@
 
 本案例建立在 [02-用户行为序列建模](../../02-user-behavior-modeling/)、[07-生成式推荐](../../07-generative-recommendation/)、[09-Scaling Law](../../09-scaling-laws/)、[14-系统与基础设施](../../14-systems-infra/) 的基础上，补充了这些目录里没有展开的 Meta 内部体系结构、长历史建模的完整谱系，以及 2026 年下半年的新工作。第 12 节专门讨论对 [电信用户行为预测](../../applications/telecom-user-behavior-prediction.md) 的启示。
 
-**本案例共四个文件，建议阅读顺序**：
+**本案例共五个文件，建议阅读顺序**：
 
 | 文件 | 内容 | 适合 |
 |---|---|---|
+| [diagrams.md](diagrams.md) | **Mermaid 图解**（18 张图）：一次请求的完整流程、离线/近线/在线三层架构、关键组件的输入输出、召回与排序结构、用户历史分档、Memento、LLaTTE、GEM 迁移、HSTU、语义分词、训练闭环、演进路线 | 先看图，快速建立直观印象 |
 | [evolution.md](evolution.md) | **关键技术发展全景（2014–2026）**：六代演进（GBDT+LR → DLRM → 共享表示 → 序列化与生成式训练 → 中心基础模型 → LLM 化与长记忆），每代解决了什么、留下了什么；十条技术主线横向总结 | 先建立整体图景 |
 | [generative-recommendation.md](generative-recommendation.md) | **Meta 的生成式推荐是怎么做的**：HSTU 的数据重构、任务重构、生成式训练、注意力改造、M-FALCON 在线打分；语义 token 与生成式检索；LLM 推理与合成数据；为什么排序仍是判别式 | 想弄清"生成式"具体指什么 |
 | 本文（README.md） | 以长记忆检索为起点的模块级拆解：长历史六种手段、召回、排序、scaling、系统、业务结果、证据质量、对电信的启示 | 查细节和数字 |
