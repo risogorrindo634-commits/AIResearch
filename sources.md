@@ -30,3 +30,4 @@
 - 会议（A）：RecSys、KDD（ADS 工业赛道）、WWW、SIGIR、CIKM、WSDM
 - 工业技术博客与报告（A/B）：Engineering at Meta、Netflix TechBlog、Google Research、Pinterest Engineering、快手 OneRec 团队技术报告、字节跳动、阿里妈妈技术、美团技术团队
 - 开源代码与基准（A）：xai-org/x-algorithm、TorchRec、FuxiCTR/BARS、RecBole、Kwai26 等公开数据集
+- 公开数据集一手页面（A）：Hugging Face 数据卡（yandex/yambda、deepvk/VK-LSVD、criteo/CriteoClickLogs、t-tech/T-ECD、McAuley-Lab/Amazon-Reviews-2023）、ailab.criteo.com、kuairand.com、天池数据集、Harvard Dataverse（Telecom Italia）、Zenodo；核实口径见 [recsys/datasets/](recsys/datasets/README.md)
