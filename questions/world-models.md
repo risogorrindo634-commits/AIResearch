@@ -20,6 +20,10 @@
 
 | 日期 | 进展 | 来源 | 说明了什么 |
 |---|---|---|---|
+| 2026-11 | NVIDIA GR00T 2：世界-动作模型（一个扩散 Transformer 联合去噪未来视频和动作），预训练约 40 万小时第一视角人类视频；仿真与真机成功率 Pearson 0.92（25 个任务） | [NVIDIA GEAR](https://research.nvidia.com/labs/gear/gr00t-2) | 世界模型从"模拟器"变成"策略骨干"；见 [multimodal-embodied/03](../multimodal-embodied/03-world-models-and-wam.md) |
+| 2026-10-02 | Runway 发布开放权重世界-动作模型 Praxis-1；称世界模型中的策略评估与真机结果相关性 0.95 | [The Robot Report](https://www.therobotreport.com/runway-introduces-praxis-1-world-action-model-robotics/) | 视频生成公司直接转向机器人策略；评估是世界模型最先落地的用途 |
+| 2026-07-02 | GigaWorld-1 / WMBench：7 个视频世界模型、超过 32.4 万次与真机配对的模拟 rollout；评估器可靠性取决于长时程动作忠实性，而非视觉真实感 | [arXiv](https://arxiv.org/abs/2607.02642) | 首个系统比较"世界模型作为策略评估器"的基准，与 P-WM-04 相关 |
+| 2026-02-17 | DreamZero：14B 视频扩散骨干做 7 Hz 闭环控制，新任务泛化比 SOTA VLA 高 2 倍以上 | [arXiv](https://arxiv.org/abs/2602.15922) | 世界-动作模型（WAM）路线的代表 |
 | 2026-10-27 | Google DeepMind 发布 Genie 4（受信测试者研究预览），一致性约 2 分钟（Genie 3 的两倍）；未公布分辨率、帧率和基准；演示了与 Gemini Robotics 结合为 Apptronik Apollo 人形机器人规划 | [Wikipedia](https://en.wikipedia.org/wiki/Genie_(AI_model))、[ctaio](https://ctaio.dev/en/physical-ai/world-models/google-genie/) | 一致性时长每代约翻倍；开始从"可玩世界"走向"机器人规划" |
 | 2026-09-28 | AMD 宣布以 82 亿美元收购 World Labs，李飞飞出任 AMD 执行副总裁兼首席科学家；预计年底前完成（需监管批准）。【待核实】有报道称 2026-11-16 已完成交割；World Labs 9 月发布 Atlas 全模态模型 | [TechCrunch](https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/)、[HPCwire](https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/)、ctaio | 芯片厂商直接收购世界模型团队，争夺物理 AI 入口 |
 | 2026-09 | Runway GWM Worlds 2 研究预览，720p/24fps 带音频 | ctaio | 视频生成公司转向交互式世界 |
@@ -39,6 +43,7 @@
 2. **潜空间预测派**（LeCun / AMI Labs、Meta V-JEPA）：在抽象表示中预测，不重建像素。主张这才是规划所需；问题是缺少令人信服的大规模演示和产品。
 3. **训练数据引擎**（NVIDIA Cosmos）：把世界模型当作合成数据工厂，服务机器人和自动驾驶。
 4. **持久 3D 生成**（World Labs Marble）：生成可导出的 3D 场景，交给传统引擎运行。
+5. **世界-动作模型**（NVIDIA DreamZero / GR00T 2、Runway Praxis-1）：把视频生成骨干直接微调成同时预测未来画面和动作的机器人策略。2026 年增长最快的方向，详见 [multimodal-embodied/03](../multimodal-embodied/03-world-models-and-wam.md)。
 
 核心争论：这几条路线是竞争关系，还是会融合成"语言模型做接口 + 世界模型做骨干"的架构？目前仍是分析师观点，没有定论。
 
