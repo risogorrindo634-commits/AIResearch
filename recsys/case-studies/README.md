@@ -15,6 +15,8 @@
 | LinkedIn | [linkedin/](linkedin/README.md) | 2026-03 Feed 重建：[LLM 双塔召回（arXiv 2510.14223）](https://arxiv.org/abs/2510.14223) 与 [Feed SR 序列排序（arXiv 2602.12354）](https://arxiv.org/abs/2602.12354)；对照组 [360Brew（arXiv 2501.16450，已撤稿）](https://arxiv.org/abs/2501.16450) | 结构化职业档案（标准化职位、资历、技能、行业、地点）+ 全站异构图 + 多边市场；属性进入模型的方式换了五次（GLMix 随机效应 → 匹配特征 → 图属性边 → 文本提示中的百分位 token → LLM 档案嵌入）；150B 的 360Brew 统一排序测试后关闭，实际上线的是分工：LLM 管属性与文本（3B 召回双塔、0.6B 档案嵌入、蒸馏搜索 SLM），HSTU 式序列模型管行为（Feed SR 时长 +2.10%、CADET 广告 CTR +11.04%）。含 2006–2026 技术发展全景、生成式与 LLM 专章、15 张 Mermaid 图、与 Meta / Netflix 对比和对电信预测的启示 |
 | 腾讯 | [tencent/](tencent/README.md) | 三篇体系级广告论文：[坍缩与纠缠（KDD 2024）](https://arxiv.org/abs/2403.00793)、[LFM4Ads（2025-08）](https://arxiv.org/abs/2508.14948)、[GPR（2025-11）](https://arxiv.org/abs/2511.10138)，内容侧 [PLE（2020）](https://doi.org/10.1145/3383313.3412236) 与 [TGR（2026-09）](https://arxiv.org/abs/2609.00986) | "多场景 × 多任务 × 样本稀疏"的代表：上万个广告位、100+ 转化类型、下游样本少 20 到数百倍；共享与分开的位置从结构层（PLE）移到嵌入层（多嵌入 +3.9%、AME 最高 +7.1%、大场景作辅助任务 +2.93%），再到上游统一（LFM4Ads 约 4 TB、80% 内容样本、平台 GMV +2.45%）和按价值扩容（Moira）；视频号广告的生成式单模型 GPR / OneRanker 宣称全量。含 2012–2026 技术发展全景、生成式推荐专章、16 张 Mermaid 图、与 Meta / 阿里 / 快手对比和对电信多省多渠道稀疏样本的启示 |
 
+十家案例各自"对电信用户行为预测的启示"的跨公司汇总（去重、共识度、路线分歧、按任务映射、优先级与实验组合）见 [十家推荐体系对电信的借鉴](../applications/telecom-lessons-from-ten-companies.md)。
+
 ## 写作约定
 
 - 每个案例一个子目录：`README.md` 为正文，`sources.md` 为来源清单（每条一手来源及本文引用的数字）；可按需增加专题文件（如 Meta、阿里、Netflix、Spotify、LinkedIn、腾讯的 `evolution.md` 技术发展全景、`generative-recommendation.md` 生成式推荐专章、`diagrams.md` Mermaid 图解）。
