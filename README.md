@@ -31,6 +31,7 @@
 | 公司案例：LinkedIn 推荐系统 | [recsys/case-studies/linkedin/](recsys/case-studies/linkedin/README.md) | 以 2026 Feed 重建（LLM 双塔召回 + Feed SR 序列排序）为起点，拆解 LinkedIn 如何使用结构化职业档案与全站图、为什么 150B 的 360Brew 没有上线、LLM 实际进入了哪些环节，覆盖 Feed、PYMK、职位匹配、广告、通知，对比 Meta 与 Netflix，并给出对电信预测（套餐、终端、合约等结构化属性）的启示 |
 | 公司案例：腾讯推荐系统 | [recsys/case-studies/tencent/](recsys/case-studies/tencent/README.md) | 以"多场景、多任务、样本稀疏"为主线拆解腾讯的 PLE、多嵌入与 STEM/AME、跨域长序列、广告基础模型 LFM4Ads、按价值扩容（Moira）与视频号广告生成式单模型（GPR、OneRanker），对比 Meta、阿里、快手，并给出对电信多省多渠道预测的启示 |
 | 多模态生成与具身智能 | [multimodal-embodied/](multimodal-embodied/README.md) | 文本模型拿下了视频和机器人两边的编排层（代码做设计类视频、工具调用编排 VLA），但没拿下执行层（直接控制机械臂成功率 0–5.5%）；格局真正的变化是视频 / 世界模型预训练变成机器人策略的底座（世界-动作模型），三条线收敛为"语言编排 + 物理先验 + 动作执行"的分层结构 |
+| RSI 推荐系统实验框架（编排 + 执行 + 评测） | [recsys/rsi-framework/](recsys/rsi-framework/README.md) | 把"用 RSI 方式自动迭代推荐模型"做成可执行的实验系统：三层分离 + 两份契约（编排层只输出实验卡、执行层只执行并返回证据、评测层独立持有封存测试集），固定且防刷分的评测协议（全局时序切分、全量排序、四种数据可见度、无偏校准集看门、哨兵任务、固定类别反馈），用小规模实验与缩放规律当"世界模型"但持续审计其保序率，以及停机规则、四个人工审核点和阶段 0–4 的出口标准 |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
 
 ## 目录结构
@@ -38,6 +39,7 @@
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
+  rsi-framework/ RSI 实验框架设计（编排层、执行层、评测协议、迭代闭环、落地阶段）
   case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/、spotify/、linkedin/、tencent/）
 multimodal-embodied/  专题调研：多模态生成与具身智能（代码视频、LLM 控制机器人、世界模型与世界-动作模型、产业格局）
 deep-dives/    单项成果或基准的详细解读
