@@ -30,3 +30,9 @@
 - 会议（A）：RecSys、KDD（ADS 工业赛道）、WWW、SIGIR、CIKM、WSDM
 - 工业技术博客与报告（A/B）：Engineering at Meta、Netflix TechBlog、Google Research、Pinterest Engineering、快手 OneRec 团队技术报告、字节跳动、阿里妈妈技术、美团技术团队
 - 开源代码与基准（A）：xai-org/x-algorithm、TorchRec、FuxiCTR/BARS、RecBole、Kwai26 等公开数据集
+
+## 多模态生成与具身智能（专题 [multimodal-embodied/](multimodal-embodied/README.md)）
+- arXiv：cs.RO、cs.CV（关键词：world action model, video policy, policy evaluation world model, embodied reasoning, hierarchical VLA, code as policy, code-to-video, agentic video editing）
+- 实验室与公司官方（A）：Google DeepMind（Gemini Robotics、Veo、Genie、Gemini Omni）、NVIDIA GEAR（GR00T、DreamZero、Cosmos）、Physical Intelligence、Figure、Runway Research、Anthropic Frontier Red Team、ByteDance Seed、HeyGen Research、Remotion
+- 行业数据（B/C）：IDC / Counterpoint 人形机器人出货、快手财报（可灵收入）、Sacra、Activant 等投资研究
+
