@@ -30,6 +30,7 @@
 - 会议（A）：RecSys、KDD（ADS 工业赛道）、WWW、SIGIR、CIKM、WSDM
 - 工业技术博客与报告（A/B）：Engineering at Meta、Netflix TechBlog、Google Research、Pinterest Engineering、快手 OneRec 团队技术报告、字节跳动、阿里妈妈技术、美团技术团队
 - 开源代码与基准（A）：xai-org/x-algorithm、TorchRec、FuxiCTR/BARS、RecBole、Kwai26 等公开数据集
+- 公开数据集一手页面（A/B，按用户规模与时间跨度重筛时使用）：Hugging Face 数据卡（yandex/yambda、deepvk/VK-LSVD、t-tech/T-ECD、ai-lab/MBD、TAAC2025/TencentGR-10M）、amazon-reviews-2023.github.io（含官方切分说明）、relbench.stanford.edu（RelBench 时间切点与流失任务定义）、cseweb.ucsd.edu/~jmcauley/datasets.html（UCSD 数据集统计）、Kaggle 数据集描述（Retailrocket、REES46、MegaMarket、Zvuk）、westlake-repl（PixelRec、MicroLens）、各数据集论文的统计表；Kaggle 竞赛数据页需登录渲染，自动核实不到时标注【待核实】
 
 ## 多模态生成与具身智能（专题 [multimodal-embodied/](multimodal-embodied/README.md)）
 - arXiv：cs.RO、cs.CV（关键词：world action model, video policy, policy evaluation world model, embodied reasoning, hierarchical VLA, code as policy, code-to-video, agentic video editing）

@@ -19,6 +19,7 @@
 | 专题 | 目录 | 一句话 |
 |---|---|---|
 | 用户行为预测与推荐系统（2016–） | [recsys/](recsys/README.md) | 14 个方向的突破性工作与时间线；当前主线是生成式、可扩展的推荐基础模型能否取代多阶段级联 |
+| 公开数据集重筛：用户 ≥ 100 万、跨度 ≥ 2 个月 | [recsys/datasets/users-1m-span-2m.md](recsys/datasets/users-1m-span-2m.md) | 换掉体积口径，只按唯一用户数与时间跨度两项硬门槛重筛并逐份一手核实：两项都达标的 **14 份**，其中带官方全局时序切分的 **5 份**、带 ≥ 1 个月远期标签的只有 **1 份**（RelBench rel-amazon 的 3 个月流失），三者兼备的没有；区分连续覆盖与多期快照，标注每份能否按周/按月切数据量阶梯，另列 8 份有一项未能核实的（KKBox、TencentGR 等），并更正 Amazon Reviews 2023 实有官方时间戳切分 |
 | 跨公司汇总：十家推荐体系对电信的借鉴 | [recsys/applications/telecom-lessons-from-ten-companies.md](recsys/applications/telecom-lessons-from-ten-companies.md) | 把十份案例约 120 条"对电信的借鉴"去重为约 30 个手段并标注共识度，归纳生成式与判别式收敛、离线用户表示、长历史、多场景、延迟反馈等共性规律和九处路线分歧，按流失、携转、升降档、融合加装、营销决策、31 省多渠道映射，评估运营商条件下的可行性，给出 P0–P3 路线、合并后的 8 个实验和不适用经验的七个根因 |
 | 公司案例：Meta 推荐系统 | [recsys/case-studies/meta/](recsys/case-studies/meta/README.md) | 以长记忆检索为起点拆解 Meta 的召回、排序、长历史建模与基础模型路线，并给出对电信预测的启示 |
 | 公司案例：阿里巴巴推荐系统 | [recsys/case-studies/alibaba/](recsys/case-studies/alibaba/README.md) | 以长序列建模谱系为起点拆解阿里的召回、精排、多任务多场景、混排与大模型路线，与 Meta 横向对比，并给出对电信预测的启示 |
@@ -38,6 +39,7 @@
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
+  datasets/      公开数据集调研（按用户规模与时间跨度重筛等）
   case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/、spotify/、linkedin/、tencent/）
 multimodal-embodied/  专题调研：多模态生成与具身智能（代码视频、LLM 控制机器人、世界模型与世界-动作模型、产业格局）
 deep-dives/    单项成果或基准的详细解读
