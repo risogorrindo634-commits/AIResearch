@@ -9,7 +9,7 @@
 | 问题 | 文件 | 当前判断（一句话） |
 |---|---|---|
 | 世界模型 | [questions/world-models.md](questions/world-models.md) | 交互式世界生成已产品化，但用于机器人规划和训练的可靠性尚未被证明，缺少独立基准 |
-| 递归自我改进（RSI） | [questions/rsi.md](questions/rsi.md) | 有界自我改进已是常态，头部实验室自报越过研发自动化阈值；开放式 RSI 未被证明 |
+| 递归自我改进（RSI） | [questions/rsi.md](questions/rsi.md) | 有界自我改进已是常态，头部实验室自报越过研发自动化阈值；开放式 RSI 未被证明，2026 年底新增的几个基准进一步显示"改进带不出原任务" |
 | 长程智能体 | [questions/long-horizon-agents.md](questions/long-horizon-agents.md) | 可验证任务的时间跨度达数十小时、约 3.6 个月翻倍；瓶颈转向验证与判断力 |
 
 日志标签：`世界模型` `RSI` `长程智能体` `推荐系统` `多模态与具身`
@@ -19,6 +19,7 @@
 | 专题 | 目录 | 一句话 |
 |---|---|---|
 | 用户行为预测与推荐系统（2016–） | [recsys/](recsys/README.md) | 14 个方向的突破性工作与时间线；当前主线是生成式、可扩展的推荐基础模型能否取代多阶段级联 |
+| 公开数据集调研（规模/获取/RSI 适配度） | [recsys/datasets/](recsys/datasets/README.md) | 把通用大规模、中小规模与电信相关的公开数据集逐一核实规模、下载方式、字段、许可与评测协议，给出 RSI 适配度排序与三层选型组合（非商用研究前提，NC 条款不设限）。**规模按仓库体积、行为日志体积、交互条数三个维度分档**：仓库体积 100 GB 以上有 8 个仓库，行为日志百 GB 级只剩 5 份，交互条数 100 亿以上有 4 份；三者齐全且有官方时序协议、可直接下载的只有 **2 份**——Yambda-5B（195 GB、47.9 亿事件、官方时序协议 + 基线）与 VK-LSVD（452 GB、407.7 亿交互、官方 GTS），**"能做百亿级序列实验"的实际上只有 VK-LSVD 一份**；Criteo 1TB（276 GB）无用户 ID 只能做 CTR，Amazon Reviews 2023（750 GB）无官方切分，T-ECD（2.81 TB）时间戳被刻意加噪，TencentGR-10M 仓库 414 GB 但行为序列仅 9.8 GB，Kwai26 发布方未授予使用权，Yahoo R10（1,190 亿事件）已下架。**字段宽度**上"百 GB 级大宽表"不存在：100 GB 以上字段最多的是 Criteo 1TB 的 40 列（属高基数稀疏而非多列），真正上千列的 KDD Cup 2009（约 1.5 万变量）只有 5 万行，大规模宽表只能自己 join 多表；电信侧四类数据互不衔接，最接近运营商离网结构的是 KKBox，最接近画像宽表的是 KDD Cup 2009 |
 | 跨公司汇总：十家推荐体系对电信的借鉴 | [recsys/applications/telecom-lessons-from-ten-companies.md](recsys/applications/telecom-lessons-from-ten-companies.md) | 把十份案例约 120 条"对电信的借鉴"去重为约 30 个手段并标注共识度，归纳生成式与判别式收敛、离线用户表示、长历史、多场景、延迟反馈等共性规律和九处路线分歧，按流失、携转、升降档、融合加装、营销决策、31 省多渠道映射，评估运营商条件下的可行性，给出 P0–P3 路线、合并后的 8 个实验和不适用经验的七个根因 |
 | 公司案例：Meta 推荐系统 | [recsys/case-studies/meta/](recsys/case-studies/meta/README.md) | 以长记忆检索为起点拆解 Meta 的召回、排序、长历史建模与基础模型路线，并给出对电信预测的启示 |
 | 公司案例：阿里巴巴推荐系统 | [recsys/case-studies/alibaba/](recsys/case-studies/alibaba/README.md) | 以长序列建模谱系为起点拆解阿里的召回、精排、多任务多场景、混排与大模型路线，与 Meta 横向对比，并给出对电信预测的启示 |
@@ -31,6 +32,8 @@
 | 公司案例：LinkedIn 推荐系统 | [recsys/case-studies/linkedin/](recsys/case-studies/linkedin/README.md) | 以 2026 Feed 重建（LLM 双塔召回 + Feed SR 序列排序）为起点，拆解 LinkedIn 如何使用结构化职业档案与全站图、为什么 150B 的 360Brew 没有上线、LLM 实际进入了哪些环节，覆盖 Feed、PYMK、职位匹配、广告、通知，对比 Meta 与 Netflix，并给出对电信预测（套餐、终端、合约等结构化属性）的启示 |
 | 公司案例：腾讯推荐系统 | [recsys/case-studies/tencent/](recsys/case-studies/tencent/README.md) | 以"多场景、多任务、样本稀疏"为主线拆解腾讯的 PLE、多嵌入与 STEM/AME、跨域长序列、广告基础模型 LFM4Ads、按价值扩容（Moira）与视频号广告生成式单模型（GPR、OneRanker），对比 Meta、阿里、快手，并给出对电信多省多渠道预测的启示 |
 | 多模态生成与具身智能 | [multimodal-embodied/](multimodal-embodied/README.md) | 文本模型拿下了视频和机器人两边的编排层（代码做设计类视频、工具调用编排 VLA），但没拿下执行层（直接控制机械臂成功率 0–5.5%）；格局真正的变化是视频 / 世界模型预训练变成机器人策略的底座（世界-动作模型），三条线收敛为"语言编排 + 物理先验 + 动作执行"的分层结构 |
+| RSI 推荐系统实验框架（编排 + 执行 + 评测） | [recsys/rsi-framework/](recsys/rsi-framework/README.md) | 把"用 RSI 方式自动迭代推荐模型"做成可执行的实验系统：三层分离 + 两份契约（编排层只输出实验卡、执行层只执行并返回证据、评测层独立持有封存测试集），固定且防刷分的评测协议（全局时序切分、全量排序、四种数据可见度、无偏校准集看门、哨兵任务、固定类别反馈），用小规模实验与缩放规律当"世界模型"但持续审计其保序率，以及停机规则、四个人工审核点和阶段 0–4 的出口标准；第 9 节用 2026 年下半年新出的四个 RSI 基准做了一轮外部对照，据此把"要进化的是技能文本而不是执行层代码"定为长期约束 |
+| Hypervolve 的 RSI 工作解读（2026-12） | [deep-dives/hypervolve-rsi.md](deep-dives/hypervolve-rsi.md) | 拆解 RSI-Compass 基准（Tier 0/1/2 三层阶梯、5 个 Base–Near 配对族、隔离与防刷分机制）、M-RSI 双环方法与三个案例，并给出这些厂商自测数字能当什么用、不能当什么用；最值得记住的两点是"在线改代码在配对近迁移任务上负迁移、只有轻量技能文本正迁移"和"Tier 2 递归层榜上仍然是空的" |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
 
 ## 目录结构
@@ -38,6 +41,8 @@
 ```
 questions/     每个关键问题一个文件（模板：templates/question.md）
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
+  datasets/      公开数据集调研（规模、下载、字段、许可、RSI 适配度）
+  rsi-framework/ RSI 实验框架设计（编排层、执行层、评测协议、迭代闭环、落地阶段）
   case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/、spotify/、linkedin/、tencent/）
 multimodal-embodied/  专题调研：多模态生成与具身智能（代码视频、LLM 控制机器人、世界模型与世界-动作模型、产业格局）
 deep-dives/    单项成果或基准的详细解读
