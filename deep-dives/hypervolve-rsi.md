@@ -1,6 +1,6 @@
 # Hypervolve（超进化智能）的 RSI 工作：RSI-Compass、M-RSI 与三个案例
 
-> 来源读取时间：2026-12-14 · 一手来源：[RSI-Compass 研究页](https://hypervolve.ai/research/rsi-compass)、[RSI-Compass 排行榜](https://hypervolve-ai.github.io/rsi-compass/)、[RSI-Compass 代码仓库](https://github.com/hypervolve-ai/rsi-compass)、[M-RSI 技术博客](https://hypervolve.ai/research/m-rsi)、[案例库](https://hypervolve.ai/research/m-rsi/showcases)
+> 来源读取时间：2026-12-14（第二轮读了技术报告 PDF，见第 8 节）· 一手来源：[RSI-Compass 研究页](https://hypervolve.ai/research/rsi-compass)、[RSI-Compass 排行榜](https://hypervolve-ai.github.io/rsi-compass/)、[RSI-Compass 代码仓库](https://github.com/hypervolve-ai/rsi-compass)、[M-RSI 技术博客](https://hypervolve.ai/research/m-rsi)、[案例库](https://hypervolve.ai/research/m-rsi/showcases)
 >
 > **阅读前提：本文所有性能数字都是厂商在自家基准上自己跑出来的，没有第三方复现。** 按本仓库的分级，它们是"一手陈述"而非"一手证据"：可以用来理解它在做什么、它自己认为什么有效，不能直接当作某个方法确实更好的判据。凡引用数字处都标注了这一点。
 
@@ -15,7 +15,7 @@ Hypervolve 是 2026 年把"递归自我改进"做成**可提交的公开基准 +
 - 公司：超进化智能（Hypervolve），创始人陈恺（此前为上海人工智能实验室大模型中心负责人）。2026 年 10 月底公布数亿元天使轮。**这段公司信息来自新浪财经上的一篇"机器之心发布"稿件，属厂商投放内容，非独立核实**〔C〕。
 - 公开渠道：官网 hypervolve.ai、GitHub 组织 `hypervolve-ai`、Hugging Face `hypervolve-ai`、X `@Hypervolve`、微信公众号与小红书。
 - 三类材料，正是 Leon 点名的那三类：
-  - **基准（技术报告）**：RSI-Compass v0.1，Apache-2.0 开源，排行榜托管在 GitHub Pages，技术报告 PDF 在仓库 `docs/paper/rsi-compass.pdf`（本轮**未读**）。
+  - **基准（技术报告）**：RSI-Compass v0.1，Apache-2.0 开源，排行榜托管在 GitHub Pages，技术报告 PDF 在仓库 `docs/paper/rsi-compass.pdf`（**2026-12-14 已读**，报告日期 2026-12-11，见第 8 节）。
   - **技术博客**：M-RSI（Meta-Research RSI），站上日期 2026-12-13。
   - **案例库**：`/research/m-rsi/showcases`，三个案例。
 
@@ -125,13 +125,32 @@ M-RSI（Meta-Research RSI）是双环结构：**Research Loop** 做任务，**Ev
 - **对 [recsys/rsi-framework/](../recsys/rsi-framework/README.md) 的设计**：直接改了三处取舍，见那份文档的第 9 节——实验卡 schema 约束升级为长期约束、要进化的是技能文本而非执行层代码、账本要把"同配置重复的标准差"单列跟踪。
 - **与 [deep-dives/rsi-bench.md](rsi-bench.md) 的关系**：RSI Bench 是第三方出题的单层测量，RSI-Compass 是厂商自建的多层测量。两者对"AI 做不动最核心的那一环"的结论一致，证据强度不同。
 
-## 8. 待核实
+## 8. 技术报告（2026-12-11）读后补充
+
+2026-12-14 读了仓库里的技术报告 `docs/paper/rsi-compass.pdf`，标题 *RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement*，署名 "Hypervolve Team"，报告日期 **2026-12-11**。它补上了前七节只能存疑的几件事。以下全部为**厂商自述**〔A（一手陈述），无第三方复现〕。
+
+**1. 运行次数与误差口径**。JEV 任务 8 次重复，BioAnalysis 45 / 54 次，全部以**均值 ± 1σ** 报告。回退到 Opus 5.5* 的试验是"显式标注而不是悄悄丢弃"。第 4 节那组方差结论（标准差 4.21 降到 0.21 与 0.41）因此是建立在有重复、有 σ 的数据上的，可以当定性结论用。
+
+**2. 算力口径**。跑完一轮完整 Tier 0 是 **43 研究小时 = 23 GPU 小时 + 20 CPU 小时**，并行之后关键路径 **8 小时墙钟**；Skills Evolve 单次 **45–60 分钟**，跑在 4 CPU / 16 GiB 的容器里，**不用 GPU**。这是目前能找到的最细的一组"一次自动研究循环要多少算力"的一手数字。
+
+**3. 脱敏与完整性做法**。证据挂载是"经 campaign 批准、密文脱敏、只读"的；技能文本与 `AGENTS.md` 在注入新一轮 R₁ 试验前要先校验哈希。报告把这件事总结成一句"完整性必须是架构层面的，不能靠约束模型行为"——与本仓库[实验框架](../recsys/rsi-framework/README.md)第 5.5 节的结论同构。
+
+**4. Tier 2 的两条空记录是有意为之。** 报告写明 Tier 2 的留出评测"在 v0.1 之后继续进行"。第 6 节原先把它当作可疑信号，**这一条应当撤回**：空是因为还没跑，不是跑挂了。
+
+**5. 报告自述的三条局限，其中一条很关键。** v0.1 的三个基线都冻结了研究者权重 M_R；Tier 2 的 DiD 与多轮轨迹未完成；**没有"算力对齐的不进化对照组"**。最后一条意味着 Tier 1 那组 10/10 提升里有多少只是"多花了算力"，目前无从分离。**这是读完报告后对 Hypervolve 这批数据最大的保留意见**——比"厂商自测"这个一般性质疑要具体得多。
+
+**6. 四条方法学结论**。① 可靠性下限：方差收益（4.21 → 0.21 / 0.41）；② 承诺与适应的取舍：在线改代码在配对近迁移任务上 −2.82 / −5.59，离线文本规则 +3.60；③ 迁移按目标类别分化，建模类工作流被放大、与环境耦合的 harness 被衰减；④ 完整性必须是架构层面的。
+
+报告的参考文献里还引了一条本轮未追的线索：**Abundant AI，FrontierRSI，https://frontier-rsi.org，2026**。
+
+## 9. 待核实
 
 | 项 | 现状 |
 |---|---|
-| RSI-Compass 技术报告 PDF | 本轮未读（`docs/paper/rsi-compass.pdf`），Tier 0/1 的运行次数、置信区间、Base 轨迹脱敏的具体做法都应从这里核 |
+| Tier 1 的"算力对齐的不进化对照组" | **报告自己说没有做**（第 8 节局限 3）。这是本批数据最大的保留意见：10/10 的提升里有多少只是多花了算力，无从分离 |
 | 排行榜的数据日期 | 排行榜页面未标注各条记录的跑分日期，研究页标注 2026.12.12 |
-| Tier 2 的留出运行何时发布 | 页面称"逐步发布"，无时间表 |
+| Tier 2 的留出运行何时发布 | **已澄清**：技术报告写明"在 v0.1 之后继续进行"，仍无具体时间表。空记录是未跑，不是跑挂 |
 | 案例二的两组收益口径 | 博客给"成本调整后收益 38.0%"，案例库页给"+251.5%"，基准与对照不同，未在一手页面找到对齐说明 |
 | 公司与融资信息 | 仅见于厂商投放稿件〔C〕，未找到独立报道或监管披露 |
 | 第三方复现 | 截至 2026-12-14 未找到任何第三方在 RSI-Compass 上提交或复现的记录 |
+| 报告引的 FrontierRSI | 参考文献列出 "Abundant AI. FrontierRSI. https://frontier-rsi.org, 2026"，本轮未追 |
