@@ -33,6 +33,7 @@
 | 公司案例：腾讯推荐系统 | [recsys/case-studies/tencent/](recsys/case-studies/tencent/README.md) | 以"多场景、多任务、样本稀疏"为主线拆解腾讯的 PLE、多嵌入与 STEM/AME、跨域长序列、广告基础模型 LFM4Ads、按价值扩容（Moira）与视频号广告生成式单模型（GPR、OneRanker），对比 Meta、阿里、快手，并给出对电信多省多渠道预测的启示 |
 | 多模态生成与具身智能 | [multimodal-embodied/](multimodal-embodied/README.md) | 文本模型拿下了视频和机器人两边的编排层（代码做设计类视频、工具调用编排 VLA），但没拿下执行层（直接控制机械臂成功率 0–5.5%）；格局真正的变化是视频 / 世界模型预训练变成机器人策略的底座（世界-动作模型），三条线收敛为"语言编排 + 物理先验 + 动作执行"的分层结构 |
 | RSI 推荐系统实验框架（编排 + 执行 + 评测） | [recsys/rsi-framework/](recsys/rsi-framework/README.md) | 把"用 RSI 方式自动迭代推荐模型"做成可执行的实验系统：三层分离 + 两份契约（编排层只输出实验卡、执行层只执行并返回证据、评测层独立持有封存测试集），固定且防刷分的评测协议（全局时序切分、全量排序、四种数据可见度、无偏校准集看门、哨兵任务、固定类别反馈），用小规模实验与缩放规律当"世界模型"但持续审计其保序率，以及停机规则、四个人工审核点和阶段 0–4 的出口标准；第 9 节用 2026 年下半年新出的四个 RSI 基准做了一轮外部对照，据此把"要进化的是技能文本而不是执行层代码"定为长期约束 |
+| Clowder AI 项目调研（多 Agent 协作平台与 Harness 实践，2026-12） | [deep-dives/clowder-ai.md](deep-dives/clowder-ai.md) | 拆解 `zts212653/clowder-ai`（前身 Cat Café，约 160 万行 TS 自举工程、4.27k Stars）的 CLI 之上多载体接入、A2A 单队列投递内核、`next` 分支 Host 瘦身与 47 包插件化切分、Hard Rails 源码核验、记忆写侧尸检（12 条路径仅 3 条健康）与 stance collapse 复盘、以及 F192 Eval 控制面与三套自进化/Harness Sunset 机制 |
 | Hypervolve 的 RSI 工作解读（2026-12） | [deep-dives/hypervolve-rsi.md](deep-dives/hypervolve-rsi.md) | 拆解 RSI-Compass 基准（Tier 0/1/2 三层阶梯、5 个 Base–Near 配对族、隔离与防刷分机制）、M-RSI 双环方法与三个案例，并给出这些厂商自测数字能当什么用、不能当什么用；最值得记住的两点是"在线改代码在配对近迁移任务上负迁移、只有轻量技能文本正迁移"和"Tier 2 递归层榜上仍然是空的" |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
 
