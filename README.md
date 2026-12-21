@@ -12,7 +12,7 @@
 | 递归自我改进（RSI） | [questions/rsi.md](questions/rsi.md) | 有界自我改进已是常态，头部实验室自报越过研发自动化阈值；开放式 RSI 未被证明，2026 年底新增的几个基准进一步显示"改进带不出原任务" |
 | 长程智能体 | [questions/long-horizon-agents.md](questions/long-horizon-agents.md) | 可验证任务的时间跨度达数十小时、约 3.6 个月翻倍；瓶颈转向验证与判断力 |
 
-日志标签：`世界模型` `RSI` `长程智能体` `推荐系统` `多模态与具身`
+日志标签：`世界模型` `RSI` `长程智能体` `推荐系统` `多模态与具身` `多智能体`
 
 ## 专题调研
 
@@ -35,6 +35,7 @@
 | RSI 推荐系统实验框架（编排 + 执行 + 评测） | [recsys/rsi-framework/](recsys/rsi-framework/design.md) | 把"用 RSI 方式自动迭代推荐模型"做成可执行的实验系统：三层分离 + 两份契约（编排层只输出实验卡、执行层只执行并返回证据、评测层独立持有封存测试集），固定且防刷分的评测协议（全局时序切分、全量排序、四种数据可见度、无偏校准集看门、哨兵任务、固定类别反馈），用小规模实验与缩放规律当"世界模型"但持续审计其保序率，以及停机规则和阶段 0–4 的出口标准；第 9 节用 2026 年下半年新出的四个 RSI 基准做了一轮外部对照，据此把"要进化的是技能文本而不是执行层代码"定为长期约束。2026-12-17 拆成两份：[design.md](recsys/rsi-framework/design.md) 是完整的设计文档，README.md 留作调研与证据底稿（核实记录、外部基准的完整数字与口径讨论都在那里，五处自相矛盾已就地改掉并留了更正标记）。design.md 补上字段级契约 A/B、`protocol.yaml` 与账本的完整 schema、闭环状态机、角色与权责、一张覆盖各层的指标总表（16 条门禁 + 14 条诊断），把"人工审核"拆成授权 / 仲裁 / 异常处理三类，并把测试集开封预算改成中心配额 |
 | Hypervolve 的 RSI 工作解读（2026-12） | [deep-dives/hypervolve-rsi.md](deep-dives/hypervolve-rsi.md) | 拆解 RSI-Compass 基准（Tier 0/1/2 三层阶梯、5 个 Base–Near 配对族、隔离与防刷分机制）、M-RSI 双环方法与三个案例，并给出这些厂商自测数字能当什么用、不能当什么用；最值得记住的两点是"在线改代码在配对近迁移任务上负迁移、只有轻量技能文本正迁移"和"Tier 2 递归层榜上仍然是空的" |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
+| 多智能体架构全景 | [multi-agent/](multi-agent/README.md) | 把"多智能体"拆成四层（开发框架、编程智能体团队编排、并行工作台、角色扮演与研究平台）加协议层，逐一拆解 LangGraph、CrewAI、Microsoft Agent Framework、OpenAI Agents SDK、Google ADK、Claude Agent SDK、AgentScope，以及 Claude Code Agent Teams、Gas Town、Paperclip、Multica、ClawTeam、Clowder AI、Ruflo 的架构、特色和优缺点；判断是框架层正在收敛为"带子 agent 的单一 harness"，编程编排层的竞争点转向工单、合并队列、预算和审批，证据一致指向"多个 agent 一起想有用，一起写很难" |
 
 ## 目录结构
 
@@ -45,6 +46,7 @@ recsys/        专题调研：用户行为预测与推荐系统，按方向分�
   rsi-framework/ RSI 实验框架（design.md 为设计文档：编排层、执行层、评测协议、迭代闭环、落地阶段；README.md 为调研与证据底稿）
   case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/、spotify/、linkedin/、tencent/）
 multimodal-embodied/  专题调研：多模态生成与具身智能（代码视频、LLM 控制机器人、世界模型与世界-动作模型、产业格局）
+multi-agent/   专题调研：多智能体架构全景（框架、编排层、协议、证据与发展方向）
 deep-dives/    单项成果或基准的详细解读
 log/           按月进展日志 YYYY-MM.md，只追加
 predictions.md 预测记录：概率、截止日期、判定标准、结果
