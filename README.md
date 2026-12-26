@@ -31,6 +31,7 @@
 | 公司案例：Spotify 推荐系统 | [recsys/case-studies/spotify/](recsys/case-studies/spotify/README.md) | 以"免费增值 + 订阅"的留存为主线拆解音频推荐：消费广度预测流失（泛听型最多低 25 个百分点）、跨品类冷启动（音乐→播客→有声书）、通用用户嵌入、长期奖励的渐进估计（Impatient Bandits、LOPE）、语义 ID 生成式召回 GLIDE 与统一模型 NEO、用户可操控推荐（Prompted Playlist、Taste Profile、对话智能体），对比 Netflix，并给出对电信预测的启示 |
 | 公司案例：LinkedIn 推荐系统 | [recsys/case-studies/linkedin/](recsys/case-studies/linkedin/README.md) | 以 2026 Feed 重建（LLM 双塔召回 + Feed SR 序列排序）为起点，拆解 LinkedIn 如何使用结构化职业档案与全站图、为什么 150B 的 360Brew 没有上线、LLM 实际进入了哪些环节，覆盖 Feed、PYMK、职位匹配、广告、通知，对比 Meta 与 Netflix，并给出对电信预测（套餐、终端、合约等结构化属性）的启示 |
 | 公司案例：腾讯推荐系统 | [recsys/case-studies/tencent/](recsys/case-studies/tencent/README.md) | 以"多场景、多任务、样本稀疏"为主线拆解腾讯的 PLE、多嵌入与 STEM/AME、跨域长序列、广告基础模型 LFM4Ads、按价值扩容（Moira）与视频号广告生成式单模型（GPR、OneRanker），对比 Meta、阿里、快手，并给出对电信多省多渠道预测的启示 |
+| 通用用户行为建模研究框架（设计稿） | [recsys/user-modeling-framework/](recsys/user-modeling-framework/README.md) | 先定决策、再验假设、最后选模型：六个要素、三个机制、四层问题，加五个可以被推翻的假设（可压缩、顺序有用、可共享、可迁移、可分离），每个假设给出实验分组、判定门槛、样本量和“不成立时怎么办”，并适配到电信。尚未做实验；框架自身也写明了怎样算失败 |
 | 多模态生成与具身智能 | [multimodal-embodied/](multimodal-embodied/README.md) | 文本模型拿下了视频和机器人两边的编排层（代码做设计类视频、工具调用编排 VLA），但没拿下执行层（直接控制机械臂成功率 0–5.5%）；格局真正的变化是视频 / 世界模型预训练变成机器人策略的底座（世界-动作模型），三条线收敛为"语言编排 + 物理先验 + 动作执行"的分层结构 |
 | RSI 推荐系统实验框架（编排 + 执行 + 评测） | [recsys/rsi-framework/](recsys/rsi-framework/design.md) | 把"用 RSI 方式自动迭代推荐模型"做成可执行的实验系统：三层分离 + 两份契约（编排层只输出实验卡、执行层只执行并返回证据、评测层独立持有封存测试集），固定且防刷分的评测协议（全局时序切分、全量排序、四种数据可见度、无偏校准集看门、哨兵任务、固定类别反馈），用小规模实验与缩放规律当"世界模型"但持续审计其保序率，以及停机规则和阶段 0–4 的出口标准；第 9 节用 2026 年下半年新出的四个 RSI 基准做了一轮外部对照，据此把"要进化的是技能文本而不是执行层代码"定为长期约束。2026-12-17 拆成两份：[design.md](recsys/rsi-framework/design.md) 是完整的设计文档，README.md 留作调研与证据底稿（核实记录、外部基准的完整数字与口径讨论都在那里，五处自相矛盾已就地改掉并留了更正标记）。design.md 补上字段级契约 A/B、`protocol.yaml` 与账本的完整 schema、闭环状态机、角色与权责、一张覆盖各层的指标总表（16 条门禁 + 14 条诊断），把"人工审核"拆成授权 / 仲裁 / 异常处理三类，并把测试集开封预算改成中心配额 |
 | Clowder AI 项目调研（多 Agent 协作平台与 Harness 实践，2026-12） | [deep-dives/clowder-ai.md](deep-dives/clowder-ai.md) | 拆解 `zts212653/clowder-ai`（前身 Cat Café，约 160 万行 TS 自举工程、4.27k Stars）的 CLI 之上多载体接入、A2A 单队列投递内核、`next` 分支 Host 瘦身与 47 包插件化切分、Hard Rails 源码核验、记忆写侧尸检（12 条路径仅 3 条健康）与 stance collapse 复盘、以及 F192 Eval 控制面与三套自进化/Harness Sunset 机制 |
@@ -47,6 +48,7 @@ questions/     每个关键问题一个文件（模板：templates/question.md�
 recsys/        专题调研：用户行为预测与推荐系统，按方向分子目录
   datasets/      公开数据集调研（规模、下载、字段、许可、RSI 适配度）
   rsi-framework/ RSI 实验框架（design.md 为设计文档：编排层、执行层、评测协议、迭代闭环、落地阶段；README.md 为调研与证据底稿）
+  user-modeling-framework/ 通用用户行为建模研究框架（五个假设的检验方法、判定门槛与电信适配）
   case-studies/  公司案例调研（如 meta/、alibaba/、pinterest/、google-youtube/、kuaishou/、bytedance/、netflix/、spotify/、linkedin/、tencent/）
 multimodal-embodied/  专题调研：多模态生成与具身智能（代码视频、LLM 控制机器人、世界模型与世界-动作模型、产业格局）
 multi-agent/   专题调研：多智能体架构全景（框架、编排层、协议、证据与发展方向）
