@@ -37,6 +37,7 @@
 | 多 Agent 编排与 System Harness 全景调研（2026-12） | [deep-dives/multi-agent-orchestration-landscape.md](deep-dives/multi-agent-orchestration-landscape.md) | 以 Clowder AI 为锚点，横向核查 2026 年底全网与 GitHub 上 20+ 个 System Harness 与多 Agent 编排项目（AgentTeams、Paperclip、OpenAI Symphony、Archon、Gas Town/City、Zeroshot、TAKT、Multica、Vibe Kanban、Orchestrator.inc、Ruflo、OMC、ClawTeam，及 API SDK / Hermes Agent 参照系），按六条路线拆解协作拓扑、控制刚性、许可差异、自进化取舍与维护熵 |
 | Hypervolve 的 RSI 工作解读（2026-12） | [deep-dives/hypervolve-rsi.md](deep-dives/hypervolve-rsi.md) | 拆解 RSI-Compass 基准（Tier 0/1/2 三层阶梯、5 个 Base–Near 配对族、隔离与防刷分机制）、M-RSI 双环方法与三个案例，并给出这些厂商自测数字能当什么用、不能当什么用；最值得记住的两点是"在线改代码在配对近迁移任务上负迁移、只有轻量技能文本正迁移"和"Tier 2 递归层榜上仍然是空的" |
 | RSI Bench 解读（Scale Labs, 2026-12） | [deep-dives/rsi-bench.md](deep-dives/rsi-bench.md) | 45 个 LLM 研发任务的基准：评分口径、各模型结果、局限，以及对 P-RSI-01 至 04 的影响 |
+| 用户行为大模型向电信迁移（2026-12） | [deep-dives/user-behavior-telecom-transfer.md](deep-dives/user-behavior-telecom-transfer.md) | 回答“用公开数据训练的用户行为大模型能否快速泛化到电信预测与推荐”：公开点击 / 购买数据训练的 ID 序列模型不能，相邻领域证据也不稳定；更有依据的是表格 / 关系型基础模型（见效快，但有许可与推荐任务的限制）和同 schema 的跨省预训练（银行、支付业有先例）。附障碍排序、五种方案对比、八组对照实验、样本量推算与停止条件 |
 | 多智能体架构全景 | [multi-agent/](multi-agent/README.md) | 把"多智能体"拆成四层（开发框架、编程智能体团队编排、并行工作台、角色扮演与研究平台）加协议层，逐一拆解 LangGraph、CrewAI、Microsoft Agent Framework、OpenAI Agents SDK、Google ADK、Claude Agent SDK、AgentScope，以及 Claude Code Agent Teams、Gas Town、Paperclip、Multica、ClawTeam、Clowder AI、Ruflo 的架构、特色和优缺点；判断是框架层正在收敛为"带子 agent 的单一 harness"，编程编排层的竞争点转向工单、合并队列、预算和审批，证据一致指向"多个 agent 一起想有用，一起写很难" |
 
 ## 目录结构
